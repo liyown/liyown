@@ -133,9 +133,9 @@ $ neofetch
 ### ⚡️ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/liyown/afilmory-edge/pull/1) in [liyown/afilmory-edge](https://github.com/liyown/afilmory-edge)
-2. 💪 Opened PR [#1](https://github.com/liyown/afilmory-edge/pull/1) in [liyown/afilmory-edge](https://github.com/liyown/afilmory-edge)
-3. 🎉 Merged PR [#1714](https://github.com/LodyAI/Lody/pull/1714) in [LodyAI/Lody](https://github.com/LodyAI/Lody)
+1. 🚀 Published release [TrendPublish v4.0.0-alpha.1](https://github.com/liyown/ai-trend-publish/releases/tag/v4.0.0-alpha.1) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+2. 🎉 Merged PR [#1](https://github.com/liyown/afilmory-edge/pull/1) in [liyown/afilmory-edge](https://github.com/liyown/afilmory-edge)
+3. 💪 Opened PR [#1](https://github.com/liyown/afilmory-edge/pull/1) in [liyown/afilmory-edge](https://github.com/liyown/afilmory-edge)
 4. 💪 Opened PR [#5](https://github.com/ugzv/CodeCatch/pull/5) in [ugzv/CodeCatch](https://github.com/ugzv/CodeCatch)
 5. 💪 Opened PR [#4](https://github.com/ugzv/CodeCatch/pull/4) in [ugzv/CodeCatch](https://github.com/ugzv/CodeCatch)
 6. ❗ Opened issue [#72](https://github.com/coderPerseus/dsh-hub/issues/72) in [coderPerseus/dsh-hub](https://github.com/coderPerseus/dsh-hub)
