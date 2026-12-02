@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceKey": "78d9b481aa83d5ec",
-  "collectedAt": "2026-12-01T15:46:12.774Z",
+  "collectedAt": "2026-12-02T21:18:44.158Z",
   "window": {
-    "from": "2025-12-01T15:46:12.774Z",
-    "to": "2026-12-01T15:46:12.774Z"
+    "from": "2025-12-02T21:18:44.158Z",
+    "to": "2026-12-02T21:18:44.158Z"
   },
   "scope": {
     "username": "liyown",
@@ -18,17 +18,13 @@
     "createdAt": "2019-09-19T05:18:46Z",
     "followers": 48,
     "following": 4,
-    "contributedTo": 51,
-    "contributions": 493,
+    "contributedTo": 53,
+    "contributions": 495,
     "commits": 408,
     "issues": 6,
     "pullRequests": 29,
     "reviews": 1,
     "calendar": [
-      {
-        "date": "2025-12-01",
-        "count": 0
-      },
       {
         "date": "2025-12-02",
         "count": 0
@@ -1488,6 +1484,10 @@
       {
         "date": "2026-12-01",
         "count": 0
+      },
+      {
+        "date": "2026-12-02",
+        "count": 2
       }
     ]
   },
@@ -1535,7 +1535,7 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2692,
+      "stars": 2693,
       "forks": 332,
       "watchers": 5,
       "issues": 119,
@@ -1679,7 +1679,7 @@
       "description": "AI 导航是一个现代化的人工智能网站导航系统，致力于帮助用户发现、分享和管理优质的 AI 工具与资源。项目采用最新的 Web 技术栈构建，提供流畅的用户体验和强大的管理功能。",
       "url": "https://github.com/liyown/ai-navigation",
       "language": "TypeScript",
-      "stars": 131,
+      "stars": 132,
       "forks": 69,
       "watchers": 2,
       "issues": 3,
@@ -1715,7 +1715,7 @@
       "description": "TrendPublish: 全自动 AI 内容生成与发布系统 | 微信公众号自动化 | 多源数据抓取 (Twitter/X、网站) | DeepseekAI、千问、讯飞模型 | 智能内容分析排序 | 定时发布 | 多模板支持 | Node.js | TypeScript | AI 技术趋势跟踪工具",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3273,
+      "stars": 3272,
       "forks": 460,
       "watchers": 22,
       "issues": 53,
@@ -2039,7 +2039,7 @@
       "description": "A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM.",
       "url": "https://github.com/liyown/marknative",
       "language": "TypeScript",
-      "stars": 655,
+      "stars": 656,
       "forks": 33,
       "watchers": 4,
       "issues": 4,
@@ -2599,7 +2599,7 @@
       "description": "TrendPublish: 全自动 AI 内容生成与发布系统 | 微信公众号自动化 | 多源数据抓取 (Twitter/X、网站) | DeepseekAI、千问、讯飞模型 | 智能内容分析排序 | 定时发布 | 多模板支持 | Node.js | TypeScript | AI 技术趋势跟踪工具",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3273,
+      "stars": 3272,
       "forks": 460,
       "watchers": 22,
       "issues": 53,
@@ -2617,7 +2617,7 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2692,
+      "stars": 2693,
       "forks": 332,
       "watchers": 5,
       "issues": 119,
@@ -2635,7 +2635,7 @@
       "description": "A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM.",
       "url": "https://github.com/liyown/marknative",
       "language": "TypeScript",
-      "stars": 655,
+      "stars": 656,
       "forks": 33,
       "watchers": 4,
       "issues": 4,
@@ -2648,7 +2648,7 @@
     }
   ],
   "totals": {
-    "stars": 7003,
+    "stars": 7005,
     "repositories": 61,
     "forks": 943,
     "watchers": 66,
@@ -2674,18 +2674,18 @@
   "rating": {
     "version": "v2",
     "grade": "SSS",
-    "score": 5037,
+    "score": 5042,
     "nextGrade": null,
     "nextScore": null,
     "progress": 1,
     "breakdown": {
       "repositories": 61,
-      "stars": 3501.5,
+      "stars": 3502.5,
       "commits": 40.8,
       "issues": 0.3,
       "pullRequests": 2.9,
       "followers": 14.4,
-      "contributedRepositories": 102,
+      "contributedRepositories": 106,
       "forks": 188.6,
       "starMilestone": 1000,
       "averageStars": 100,
