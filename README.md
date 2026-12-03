@@ -133,15 +133,15 @@ $ neofetch
 ### ⚡️ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [TrendPublish v4.0.0-alpha.1](https://github.com/liyown/ai-trend-publish/releases/tag/v4.0.0-alpha.1) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-2. 🎉 Merged PR [#1](https://github.com/liyown/afilmory-edge/pull/1) in [liyown/afilmory-edge](https://github.com/liyown/afilmory-edge)
-3. 💪 Opened PR [#1](https://github.com/liyown/afilmory-edge/pull/1) in [liyown/afilmory-edge](https://github.com/liyown/afilmory-edge)
-4. 💪 Opened PR [#5](https://github.com/ugzv/CodeCatch/pull/5) in [ugzv/CodeCatch](https://github.com/ugzv/CodeCatch)
-5. 💪 Opened PR [#4](https://github.com/ugzv/CodeCatch/pull/4) in [ugzv/CodeCatch](https://github.com/ugzv/CodeCatch)
-6. ❗ Opened issue [#72](https://github.com/coderPerseus/dsh-hub/issues/72) in [coderPerseus/dsh-hub](https://github.com/coderPerseus/dsh-hub)
-7. 🗣 Commented on [#151](https://github.com/dsh-pub/dsh-pub/pull/151#issuecomment-6354771770) in [dsh-pub/dsh-pub](https://github.com/dsh-pub/dsh-pub)
-8. 🗣 Commented on [#151](https://github.com/dsh-pub/dsh-pub/pull/151#issuecomment-6354770615) in [dsh-pub/dsh-pub](https://github.com/dsh-pub/dsh-pub)
-9. 🗣 Commented on [#8558](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/8558#issuecomment-6354716342) in [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)
+1. 🔒 Closed issue [#69](https://github.com/liyown/ai-trend-publish/issues/69) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+2. 🔒 Closed issue [#76](https://github.com/liyown/ai-trend-publish/issues/76) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+3. 🗣 Commented on [#77](https://github.com/liyown/ai-trend-publish/issues/77#issuecomment-7373755838) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+4. 🎉 Merged PR [#78](https://github.com/liyown/ai-trend-publish/pull/78) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+5. 🔒 Closed issue [#77](https://github.com/liyown/ai-trend-publish/issues/77) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+6. 💪 Opened PR [#78](https://github.com/liyown/ai-trend-publish/pull/78) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+7. 🚀 Published release [TrendPublish v4.0.0-alpha.1](https://github.com/liyown/ai-trend-publish/releases/tag/v4.0.0-alpha.1) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+8. 🎉 Merged PR [#1](https://github.com/liyown/afilmory-edge/pull/1) in [liyown/afilmory-edge](https://github.com/liyown/afilmory-edge)
+9. 💪 Opened PR [#1](https://github.com/liyown/afilmory-edge/pull/1) in [liyown/afilmory-edge](https://github.com/liyown/afilmory-edge)
 10. ❌ Closed PR [#1](https://github.com/liyown/awesome-dsh-plugin/pull/1) in [liyown/awesome-dsh-plugin](https://github.com/liyown/awesome-dsh-plugin)
 <!--END_SECTION:activity-->
 
