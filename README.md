@@ -36,7 +36,7 @@ $ neofetch
   <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/star-track/profile-dark-compact.svg" />
   <source media="(max-width: 640px)" srcset="assets/star-track/profile-light-compact.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/star-track/profile-dark.svg" />
-  <img src="assets/star-track/profile-light.svg" alt="Liuyaowen: 7005 stars, 61 repositories, 495 contributions, SSS (5042). Updated 2026-12-02 UTC." width="100%" />
+  <img src="assets/star-track/profile-light.svg" alt="Liuyaowen: 7008 stars, 61 repositories, 500 contributions, SSS (5045). Updated 2026-12-04 UTC." width="100%" />
 </picture>
 
 [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish) · [Afilmory/afilmory](https://github.com/Afilmory/afilmory) · [liyown/marknative](https://github.com/liyown/marknative)
