@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceKey": "78d9b481aa83d5ec",
-  "collectedAt": "2026-12-04T00:52:23.521Z",
+  "collectedAt": "2026-12-05T07:22:59.501Z",
   "window": {
-    "from": "2025-12-04T00:52:23.521Z",
-    "to": "2026-12-04T00:52:23.521Z"
+    "from": "2025-12-05T07:22:59.501Z",
+    "to": "2026-12-05T07:22:59.501Z"
   },
   "scope": {
     "username": "liyown",
@@ -19,16 +19,12 @@
     "followers": 48,
     "following": 4,
     "contributedTo": 54,
-    "contributions": 500,
-    "commits": 409,
+    "contributions": 508,
+    "commits": 411,
     "issues": 6,
-    "pullRequests": 30,
+    "pullRequests": 32,
     "reviews": 1,
     "calendar": [
-      {
-        "date": "2025-12-04",
-        "count": 0
-      },
       {
         "date": "2025-12-05",
         "count": 0
@@ -1487,7 +1483,11 @@
       },
       {
         "date": "2026-12-04",
-        "count": 2
+        "count": 4
+      },
+      {
+        "date": "2026-12-05",
+        "count": 6
       }
     ]
   },
@@ -1535,7 +1535,7 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2693,
+      "stars": 2692,
       "forks": 332,
       "watchers": 5,
       "issues": 119,
@@ -1683,7 +1683,7 @@
       "forks": 69,
       "watchers": 2,
       "issues": 3,
-      "closedIssues": 1,
+      "closedIssues": 3,
       "pullRequests": 6,
       "mergedPullRequests": 4,
       "isFork": false,
@@ -1715,13 +1715,13 @@
       "description": "TrendPublish: 全自动 AI 内容生成与发布系统 | 微信公众号自动化 | 多源数据抓取 (Twitter/X、网站) | DeepseekAI、千问、讯飞模型 | 智能内容分析排序 | 定时发布 | 多模板支持 | Node.js | TypeScript | AI 技术趋势跟踪工具",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3274,
+      "stars": 3275,
       "forks": 460,
       "watchers": 22,
       "issues": 54,
-      "closedIssues": 52,
-      "pullRequests": 16,
-      "mergedPullRequests": 9,
+      "closedIssues": 53,
+      "pullRequests": 18,
+      "mergedPullRequests": 11,
       "isFork": false,
       "isArchived": false,
       "createdAt": "2025-01-13T12:32:39Z"
@@ -2599,13 +2599,13 @@
       "description": "TrendPublish: 全自动 AI 内容生成与发布系统 | 微信公众号自动化 | 多源数据抓取 (Twitter/X、网站) | DeepseekAI、千问、讯飞模型 | 智能内容分析排序 | 定时发布 | 多模板支持 | Node.js | TypeScript | AI 技术趋势跟踪工具",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3274,
+      "stars": 3275,
       "forks": 460,
       "watchers": 22,
       "issues": 54,
-      "closedIssues": 52,
-      "pullRequests": 16,
-      "mergedPullRequests": 9,
+      "closedIssues": 53,
+      "pullRequests": 18,
+      "mergedPullRequests": 11,
       "isFork": false,
       "isArchived": false,
       "createdAt": "2025-01-13T12:32:39Z"
@@ -2617,7 +2617,7 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2693,
+      "stars": 2692,
       "forks": 332,
       "watchers": 5,
       "issues": 119,
@@ -2653,9 +2653,9 @@
     "forks": 943,
     "watchers": 66,
     "issues": 201,
-    "pullRequests": 253,
-    "issueCloseRate": 75.62189054726367,
-    "prMergeRate": 72.72727272727273,
+    "pullRequests": 255,
+    "issueCloseRate": 77.11442786069652,
+    "prMergeRate": 72.94117647058823,
     "topLanguage": "TypeScript",
     "languages": {
       "TypeScript": 15,
@@ -2674,16 +2674,16 @@
   "rating": {
     "version": "v2",
     "grade": "SSS",
-    "score": 5045,
+    "score": 5046,
     "nextGrade": null,
     "nextScore": null,
     "progress": 1,
     "breakdown": {
       "repositories": 61,
       "stars": 3504,
-      "commits": 40.9,
+      "commits": 41.1,
       "issues": 0.3,
-      "pullRequests": 3,
+      "pullRequests": 3.2,
       "followers": 14.4,
       "contributedRepositories": 108,
       "forks": 188.6,
