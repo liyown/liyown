@@ -133,16 +133,16 @@ $ neofetch
 ### ⚡️ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v4.0.0-alpha.2 — 34 渠道发布矩阵与官方浏览器发布伴侣](https://github.com/liyown/ai-trend-publish/releases/tag/v4.0.0-alpha.2) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-2. 🔒 Closed issue [#10](https://github.com/liyown/ai-navigation/issues/10) in [liyown/ai-navigation](https://github.com/liyown/ai-navigation)
-3. 🔒 Closed issue [#5](https://github.com/liyown/ai-navigation/issues/5) in [liyown/ai-navigation](https://github.com/liyown/ai-navigation)
-4. 🔒 Closed issue [#57](https://github.com/liyown/ai-trend-publish/issues/57) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-5. 🔒 Closed issue [#69](https://github.com/liyown/ai-trend-publish/issues/69) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-6. 🔒 Closed issue [#76](https://github.com/liyown/ai-trend-publish/issues/76) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-7. 🗣 Commented on [#77](https://github.com/liyown/ai-trend-publish/issues/77#issuecomment-7373755838) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-8. 🎉 Merged PR [#78](https://github.com/liyown/ai-trend-publish/pull/78) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-9. 🔒 Closed issue [#77](https://github.com/liyown/ai-trend-publish/issues/77) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-10. 💪 Opened PR [#78](https://github.com/liyown/ai-trend-publish/pull/78) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+1. 🎉 Merged PR [#80](https://github.com/liyown/ai-trend-publish/pull/80) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+2. 💪 Opened PR [#80](https://github.com/liyown/ai-trend-publish/pull/80) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+3. 🎉 Merged PR [#79](https://github.com/liyown/ai-trend-publish/pull/79) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+4. 💪 Opened PR [#79](https://github.com/liyown/ai-trend-publish/pull/79) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+5. 🚀 Published release [v4.0.0-alpha.2 — 34 渠道发布矩阵与官方浏览器发布伴侣](https://github.com/liyown/ai-trend-publish/releases/tag/v4.0.0-alpha.2) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+6. 🔒 Closed issue [#10](https://github.com/liyown/ai-navigation/issues/10) in [liyown/ai-navigation](https://github.com/liyown/ai-navigation)
+7. 🔒 Closed issue [#5](https://github.com/liyown/ai-navigation/issues/5) in [liyown/ai-navigation](https://github.com/liyown/ai-navigation)
+8. 🔒 Closed issue [#57](https://github.com/liyown/ai-trend-publish/issues/57) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+9. 🔒 Closed issue [#69](https://github.com/liyown/ai-trend-publish/issues/69) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+10. 🔒 Closed issue [#76](https://github.com/liyown/ai-trend-publish/issues/76) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
 <!--END_SECTION:activity-->
 
 [![GitHub Roast](https://githubroast.dev/api/card/liyown)](https://githubroast.dev/u/liyown)
