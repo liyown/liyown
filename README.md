@@ -118,6 +118,7 @@ $ neofetch
 ### 📰 Blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [T3 Code 是怎么把 Agent 的输出送到 WebSocket 上的？](https://liuyaowen.cn/posts/engineering-toolchain/t3-websocket-agent-events)
 - [一个人同时指挥十几个 Coding Agent，到底该用什么工具？](https://liuyaowen.cn/posts/engineering-toolchain/multi-agent-coding-platforms-comparison)
 - [模块化单体里的 DDD：跨域调用与两种 Service 的分界](https://liuyaowen.cn/posts/software-architecture-design/ddd-modular-monolith-cross-domain-calls-and-two-kinds-of-service)
 - [第六篇：指令集架构与计算机生态](https://liuyaowen.cn/posts/codenotes/isa-and-computer-ecosystem)
@@ -127,7 +128,6 @@ $ neofetch
 - [第二篇：程序如何变成机器指令](https://liuyaowen.cn/posts/codenotes/how-code-becomes-machine-instructions)
 - [从零理解 x86-64 指令集：第一篇：指令集架构（ISA）的本质](https://liuyaowen.cn/posts/codenotes/x86-64-cpu)
 - [告别“守门”：AI 驱动的现代代码审查工程演进](https://liuyaowen.cn/posts/engineering-toolchain/code-review-in-ai-era)
-- [现代 Web 与 App 认证体系：从 Session、OAuth 到 PKCE 的完整实践](https://liuyaowen.cn/posts/web-typescript/web-app-authentication-session-oauth-pkce)
 <!-- BLOG-POST-LIST:END -->
 
 ### ⚡️ Recent Activity
