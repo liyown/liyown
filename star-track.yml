@@ -2,16 +2,10 @@ username: liyown
 scope: all
 
 profile:
-  name: Liuyaowen
+  name: Evan
   initials: LY
-  headline: 把想法，做成开源作品。
+  headline: Building BecomeOPC and open-source tools.
 
-# Discover public organization memberships by default.
-# For organizations with private membership, list their login names explicitly:
-# organizations:
-#   - your-organization
-
-# Empty means the three most-starred eligible projects. Set a list to curate it.
 featured: []
 
 repositories:
@@ -21,8 +15,9 @@ repositories:
 
 appearance:
   theme: auto
-  locale: zh-CN
-  title: OPEN SOURCE PROFILE
+  locale: en
+  title: Open Source Overview
+  footer: none
 
 rating:
   enabled: true

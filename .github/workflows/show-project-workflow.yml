@@ -1,17 +1,54 @@
-name: show project workflow
+name: Show Projects
+
 on:
-  schedule: # Run workflow automatically
-    - cron: "0 0 * * *" # 每天午夜运行一次
-  workflow_dispatch: # Run workflow manually (without waiting for the cron to be called), through the GitHub Actions Workflow page directly
+  schedule:
+    - cron: '5 0 * * *'
+  workflow_dispatch:
+
 permissions:
-  contents: write # To write the generated contents to the readme
+  contents: write
+
+concurrency:
+  group: show-projects
+  cancel-in-progress: false
 
 jobs:
   update-main:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: liyown/show-projects-action@v0.0.9
+      - uses: liyown/show-projects-action@main
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           owner: liyown
+          format: table
+          sort-by: stars
+          max-description-length: 140
+          exclude: |
+            liyown
+            verilog-electronic-clock-course
+            watch-free-rtos-course
+            image-super-resolution-course
+            tomcat-servlet-study
+            top-news-study
+            javaweb-study
+            ALLSSM-study
+            transformer-english2chinese-study
+            federated-learning-class-Information-mining
+            Addressing-Class-Imbalance-in-Federated-Learning--integrate-impl
+            federated-learning-pytorch
+            some-else
+            request
+            pic-go
+            anitalker
+            order-management
+            SKILL
+            mkagent
+            springboot-starter
+            spring-cloud-starter
+            react-starter
+            springboot-middlewave-example
+            springboot-oj-backend
+            spring-cloud-sandbox-backend
+            vue3-Oj-front
+            mkdocs

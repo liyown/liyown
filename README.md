@@ -34,30 +34,30 @@ Also creating **[dshx.io](https://dshx.io)** and open-source software across Typ
 <!--PROJECTS-->
 | Repository | Description | Language | Stars |
 | :--- | :--- | :--- | ---: |
-| [ai-trend-publish](https://github.com/liyown/ai-trend-publish) | TrendPublish: 全自动 AI 内容生成与发布系统 \| 微信公众号自动化 \| 多源数据抓取 (Twitter/X、网站) \| DeepseekAI、千问、讯飞模型 \| 智能内容分析排序 \| 定时发布 \| 多模板支持 \| Node… | TypeScript | 3,279 |
+| [ai-trend-publish](https://github.com/liyown/ai-trend-publish) | Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing. | TypeScript | 3,279 |
 | [marknative](https://github.com/liyown/marknative) | A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM. | TypeScript | 656 |
-| [ai-navigation](https://github.com/liyown/ai-navigation) | AI 导航是一个现代化的人工智能网站导航系统，致力于帮助用户发现、分享和管理优质的 AI 工具与资源。项目采用最新的 Web 技术栈构建，提供流畅的用户体验和强大的管理功能。 | TypeScript | 132 |
-| [ai-search4ai-go](https://github.com/liyown/ai-search4ai-go) | Search4AI-Go 是一个用 Go 语言实现的 AI 搜索代理服务，它允许大型语言模型通过 API 调用来获取实时互联网信息 | Go | 74 |
-| [XHSSpec](https://github.com/liyown/XHSSpec) | 一套规范驱动 AI 的小红书运营系统——输入主题，AI 帮你写选题、生成文案、设计封面、分析数据、复盘、沉淀知识库、文章系列续写、自动优化等等 | TypeScript | 47 |
-| [nextjs_stream_demo](https://github.com/liyown/nextjs_stream_demo) | Next.js流式传输和Suspense原理演示 📚 从原理到实践，深入解析Next.js流式渲染技术。通过对比演示$RC函数和 self.__next_f队列两种实现方式，帮助开发者理解React现代渲染机制的底层原理。 ✨ 主要特点… | JavaScript | 27 |
+| [ai-navigation](https://github.com/liyown/ai-navigation) | A curated directory and management platform for discovering and sharing AI tools. | TypeScript | 132 |
+| [ai-search4ai-go](https://github.com/liyown/ai-search4ai-go) | A Go search proxy enabling LLMs to fetch real-time web information via API. | Go | 74 |
+| [XHSSpec](https://github.com/liyown/XHSSpec) | Spec-driven AI workflow for Xiaohongshu: ideation, copywriting, cover generation, and analytics. | TypeScript | 47 |
+| [nextjs_stream_demo](https://github.com/liyown/nextjs_stream_demo) | Interactive breakdown of Next.js streaming SSR and Suspense internals ($RC and self.__next_f). | JavaScript | 27 |
 | [get_bibtex](https://github.com/liyown/get_bibtex) | A Python tool for fetching citations from multiple sources. | Python | 17 |
 | [dshx](https://github.com/liyown/dshx) | Build, test, and ship typed DeepSeek Harness plugins — framework, scaffolding, and a verified community Hub. | TypeScript | 8 |
-| [model-server](https://github.com/liyown/model-server) | 使用fastapi为AI模型提供推理服务，提供鉴权，错误重试，超时重试，异步任务，任务进度查询，数据校验等 | Python | 7 |
-| [star-track-action](https://github.com/liyown/star-track-action) | 自动为你的README生成一张的GitHub统计卡片，通过这个GitHub Action展示你的开源贡献和活动数据 | TypeScript | 3 |
-| [img](https://github.com/liyown/img) | Native image workspace for macOS, Windows and Linux. Manage your image storage, process images, sync libraries and repa… | Rust | 3 |
+| [model-server](https://github.com/liyown/model-server) | FastAPI inference server for AI models with auth, retries, async tasks, and progress tracking. | Python | 7 |
+| [star-track-action](https://github.com/liyown/star-track-action) | Generate minimal, theme-aware GitHub open-source profile SVG cards via GitHub Actions. | TypeScript | 3 |
+| [img](https://github.com/liyown/img) | Native image workspace for macOS, Windows and Linux. Manage your image storage, process images, sync libraries and repair article links. Ru… | Rust | 3 |
 | [shiroi-deploy](https://github.com/liyown/shiroi-deploy) | 一键部署 Shiroi（Docker Compose + Nginx 反代 + Let's Encrypt HTTPS）。 | Shell | 2 |
 | [json-trans](https://github.com/liyown/json-trans) | A tool for translating JSON files from English to Chinese using Baidu And Google Translate API | Python | 2 |
-| [ai-wordcraft](https://github.com/liyown/ai-wordcraft) | WordCraftAI 是一款基于 Office Add-in 技术的 Microsoft Word 智能插件，采用 React 框架构建，旨在通过 AI 技术提升文档创作效率，提供对话式插入、智能润色和文章生成三大核心功能，帮助用户快速… | TypeScript | 2 |
-| [ai-nav-extension](https://github.com/liyown/ai-nav-extension) | AI Nav 网站提交插件是 [AI Navigation](https://github.com/OpenAISpace/ai-navigation) 项目的配套 Chrome 扩展，用于快速收藏和提交 AI 相关网站。插件采用现代化的… | JavaScript | 2 |
+| [ai-wordcraft](https://github.com/liyown/ai-wordcraft) | WordCraftAI 是一款基于 Office Add-in 技术的 Microsoft Word 智能插件，采用 React 框架构建，旨在通过 AI 技术提升文档创作效率，提供对话式插入、智能润色和文章生成三大核心功能，帮助用户快速生成、优化和定制高质量文档内容。 | TypeScript | 2 |
+| [ai-nav-extension](https://github.com/liyown/ai-nav-extension) | Companion Chrome extension for AI Navigation to bookmark and submit AI tools in one click. | JavaScript | 2 |
 | [memvault](https://github.com/liyown/memvault) | Local-first conversation archive and memory layer for AI agents | Go | 1 |
 | [git-spread](https://github.com/liyown/git-spread) | A TUI for spreading Git branches, commits, and PRs across release branches. | Go | 1 |
 | [MailRelay](https://github.com/liyown/MailRelay) | Turn authenticated email into safe, auditable automation commands. | Go | 1 |
 | [superpower-enterprise](https://github.com/liyown/superpower-enterprise) | The enterprise augment layer for obra/superpowers. | TypeScript | 1 |
-| [show-projects-action](https://github.com/liyown/show-projects-action) | 一个 GitHub Action，用于在 README 中展示组织或用户的项目列表。 | TypeScript | 1 |
+| [show-projects-action](https://github.com/liyown/show-projects-action) | A GitHub Action to render user or organization repositories in README as a sortable list or table. | TypeScript | 1 |
 | [skill-toolkit](https://github.com/liyown/skill-toolkit) | A growing toolkit of reusable AI agent skills | — | 1 |
-| [FlowBFF](https://github.com/liyown/FlowBFF) | FlowBFF 是一个高可配置的 BFF（Backend for Frontend）框架，旨在简化前后端之间的复杂交互，提供灵活的工作流编排能力。通过直观的可视化编辑器，开发者可以轻松设计和配置 API 的工作流逻辑，实现数据聚合、转换、… | — | 1 |
+| [FlowBFF](https://github.com/liyown/FlowBFF) | Configurable Backend-for-Frontend (BFF) framework with visual API workflow orchestration and caching. | — | 1 |
 | [autoservice](https://github.com/liyown/autoservice) | 一个简单高效的 systemd 服务管理工具，支持自动创建配置文件并智能适配不同类型的服务。 | Python | 1 |
-| [shiro-applet](https://github.com/liyown/shiro-applet) | 适用于mx-sapce的小程序展示端 | JavaScript | 1 |
+| [shiro-applet](https://github.com/liyown/shiro-applet) | Mini-program client for mx-space. | JavaScript | 1 |
 | [afilmory-edge](https://github.com/liyown/afilmory-edge) | A personal, Cloudflare-native photo gallery derived from Afilmory | TypeScript | — |
 | [vite-study](https://github.com/liyown/vite-study) | Vite 渐进教程与 11 个可运行实验：配置、HMR、构建、插件 Hook、多环境 SSR 与服务端函数编译 | JavaScript | — |
 | [homebrew-tap](https://github.com/liyown/homebrew-tap) | Homebrew formulae for liyown tools, updated by release workflows | Ruby | — |
@@ -65,7 +65,7 @@ Also creating **[dshx.io](https://dshx.io)** and open-source software across Typ
 | [1panel-cli](https://github.com/liyown/1panel-cli) | Independent CLI for remotely managing 1Panel V2 instances | Go | — |
 | [looplane](https://github.com/liyown/looplane) | Loop engineering scaffold for Linear-based local agents. | — | — |
 | [wechat-openclaw](https://github.com/liyown/wechat-openclaw) | OpenClaw 微信接入解析，演示微信通道如何接入、适配并复用宿主 Agent 能力 | TypeScript | — |
-| [mcp-Interactivebrokers](https://github.com/liyown/mcp-Interactivebrokers) | 这是一个基于 FastAPI 和 FastMCP 的 Interactive Brokers API 包装器，提供了简单易用的 REST API 接口来与 Interactive Brokers 进行交互。 | Python | — |
+| [mcp-Interactivebrokers](https://github.com/liyown/mcp-Interactivebrokers) | REST and MCP wrapper for the Interactive Brokers API built with FastAPI and FastMCP. | Python | — |
 | [auto-star](https://github.com/liyown/auto-star) | Automatically like GitHub repositories with rate limiting based on gitstarhub | Python | — |
 | [devlog-generator](https://github.com/liyown/devlog-generator) | An intelligent development log generator that automatically creates logs from Git commits with AI enhancement support | TypeScript | — |
 <!--/PROJECTS-->
