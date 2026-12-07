@@ -1,32 +1,8 @@
-### Hi there 👋 I'm Evan Liu
+## Evan · Yaowen Liu
 
-```
-$ whoami
-Evan Liu — Full-stack Developer
+Building **[BecomeOPC](https://becomeopc.com)** — tools and infrastructure for one-person companies, from evaluating what to build to deploying and running daily operations on one account.
 
-$ cat ~/.mission
-> Build useful tools
-> Ship products
-> Keep learning
-
-$ neofetch
-    ┌─[ liyown@github ]               ／l、
-    │                               （ﾟ､ ｡ ７
-    ├─ Focus                          l  ~ヽ
-    │  ├─ AI / Agents                 じしf_,)ノ
-    │  └─ DevOps
-    │
-    ├─ Blog                           [ Status: Coding... ]
-    │  └─ liuyaowen.cn                [ Mood:   Daimeng   ]
-    │
-    └─ Stack
-       ├─ TS / Java / Python / AI Coding
-       └─ UI/UX And Design
-```
----
-*Talk is cheap, show me the code.*
-
-
+Also creating **[dshx.io](https://dshx.io)** and open-source software across TypeScript, Go, Rust, and Swift. Writing at **[liyown.com](https://liyown.com)**.
 
 <!-- BEGIN_GITHUB_STATS -->
 
@@ -36,135 +12,103 @@ $ neofetch
   <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/star-track/profile-dark-compact.svg" />
   <source media="(max-width: 640px)" srcset="assets/star-track/profile-light-compact.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/star-track/profile-dark.svg" />
-  <img src="assets/star-track/profile-light.svg" alt="Liuyaowen: 7014 stars, 61 repositories, 524 contributions, SSS (5050). Updated 2026-12-07 UTC." width="100%" />
+  <img src="assets/star-track/profile-light.svg" alt="Evan: 7014 stars, 61 repositories, 524 contributions, SSS (5050). Updated 2026-12-07 UTC." width="100%" />
 </picture>
-
-[liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish) · [Afilmory/afilmory](https://github.com/Afilmory/afilmory) · [liyown/marknative](https://github.com/liyown/marknative)
-
-<details>
-<summary>查看统计与评分明细</summary>
-
-[完整统计报告](assets/star-track/summary.md) · [JSON](assets/star-track/stats.json)
-
-</details>
 
 <!-- prettier-ignore-end -->
 
 <!-- END_GITHUB_STATS -->
 
-想拥有同款开源名片？[让 Agent 一键接入 →](https://github.com/liyown/star-track-action#一键-agent-接入)
+### Selected Work
 
+- **[BecomeOPC](https://becomeopc.com)** — Tools and infrastructure for one-person companies: evaluate, assemble, deploy, and run daily operations on one account.
+- **[ai-trend-publish](https://github.com/liyown/ai-trend-publish)** — Multi-source AI trend collection, LLM ranking, and scheduled publishing pipeline for WeChat Official Accounts.
+- **[marknative](https://liyown.github.io/marknative/)** — Markdown rendering engine that outputs paginated PNG and SVG without a browser, Chromium, or DOM.
+- **[dshx](https://dshx.io)** — Typed plugin framework, CLI scaffold, and community hub for DeepSeek Harness.
+- **[img](https://liyown.github.io/img/)** — Cross-platform native image workspace in Rust (desktop app, CLI, and Agent Skill).
+- **[memvault](https://liyown.github.io/memvault)** — Local-first conversation archive and memory layer for AI agents in Go.
+- **[XHSSpec](https://liyown.github.io/XHSSpec/)** — Spec-driven AI workflow for Xiaohongshu ideation, copywriting, cover generation, and analytics.
 
-### 📌 My Projects
+### Open Source
 
 <!--PROJECTS-->
-- [afilmory-edge](https://github.com/liyown/afilmory-edge) - A personal, Cloudflare-native photo gallery derived from Afilmory
-- [vite-study](https://github.com/liyown/vite-study) - Vite 渐进教程与 11 个可运行实验：配置、HMR、构建、插件 Hook、多环境 SSR 与服务端函数编译
-- [homebrew-tap](https://github.com/liyown/homebrew-tap) - Homebrew formulae for liyown tools, updated by release workflows
-- [memvault](https://github.com/liyown/memvault) - Local-first conversation archive and memory layer for AI agents
-- [dshx](https://github.com/liyown/dshx) - Build, test, and ship typed DeepSeek Harness plugins — framework, scaffolding, and a verified community Hub.
-- [honor-card](https://github.com/liyown/honor-card) - 可自定义并本地保存的电子工卡页面
-- [1panel-cli](https://github.com/liyown/1panel-cli) - Independent CLI for remotely managing 1Panel V2 instances
-- [img](https://github.com/liyown/img) - Native image workspace for macOS, Windows and Linux. Manage your image storage, process images, sync libraries and repair article links. Rust desktop, CLI and Agent Skill.
-- [SKILL](https://github.com/liyown/SKILL)
-- [MailRelay](https://github.com/liyown/MailRelay) - Turn authenticated email into safe, auditable automation commands.
-- [looplane](https://github.com/liyown/looplane) - Loop engineering scaffold for Linear-based local agents.
-- [git-spread](https://github.com/liyown/git-spread) - A TUI for spreading Git branches, commits, and PRs across release branches.
-- [superpower-enterprise](https://github.com/liyown/superpower-enterprise) - The enterprise augment layer for obra/superpowers.
-- [marknative](https://github.com/liyown/marknative) - A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM.
-- [wechat-openclaw](https://github.com/liyown/wechat-openclaw) - OpenClaw 微信接入解析，演示微信通道如何接入、适配并复用宿主 Agent 能力
-- [skill-toolkit](https://github.com/liyown/skill-toolkit) - A growing toolkit of reusable AI agent skills
-- [XHSSpec](https://github.com/liyown/XHSSpec) - 一套规范驱动 AI 的小红书运营系统——输入主题，AI 帮你写选题、生成文案、设计封面、分析数据、复盘、沉淀知识库、文章系列续写、自动优化等等
-- [shiroi-deploy](https://github.com/liyown/shiroi-deploy) - 一键部署 Shiroi（Docker Compose + Nginx 反代 + Let's Encrypt HTTPS）。
-- [show-projects-action](https://github.com/liyown/show-projects-action) - 一个 GitHub Action，用于在 README 中展示组织或用户的项目列表。
-- [mcp-Interactivebrokers](https://github.com/liyown/mcp-Interactivebrokers) - 这是一个基于 FastAPI 和 FastMCP 的 Interactive Brokers API 包装器，提供了简单易用的 REST API 接口来与 Interactive Brokers 进行交互。
-- [star-track-action](https://github.com/liyown/star-track-action) - 自动为你的README生成一张的GitHub统计卡片，通过这个GitHub Action展示你的开源贡献和活动数据
-- [nextjs_stream_demo](https://github.com/liyown/nextjs_stream_demo) - Next.js流式传输和Suspense原理演示  📚 从原理到实践，深入解析Next.js流式渲染技术。通过对比演示$RC函数和 self.__next_f队列两种实现方式，帮助开发者理解React现代渲染机制的底层原理。  ✨ 主要特点: 实现了两种流式传输方案的对比演示。完整展示HTTP分块传输的工作原理。包含详细的教程文档和注释 🧠 无论你是React进阶学习者，还是对现代SSR渲染技术感兴趣的开发者，这个项目都能帮助你深入理解Next.js如何优化用户体验和提高应用性能。
-- [FlowBFF](https://github.com/liyown/FlowBFF) - FlowBFF 是一个高可配置的 BFF（Backend for Frontend）框架，旨在简化前后端之间的复杂交互，提供灵活的工作流编排能力。通过直观的可视化编辑器，开发者可以轻松设计和配置 API 的工作流逻辑，实现数据聚合、转换、缓存等复杂操作。FlowBFF 集成了强大的执行引擎、缓存系统和日志管理，支持高并发、低延迟的 API 请求处理。
-- [ai-wordcraft](https://github.com/liyown/ai-wordcraft) - WordCraftAI 是一款基于 Office Add-in 技术的 Microsoft Word 智能插件，采用 React 框架构建，旨在通过 AI 技术提升文档创作效率，提供对话式插入、智能润色和文章生成三大核心功能，帮助用户快速生成、优化和定制高质量文档内容。
-- [autoservice](https://github.com/liyown/autoservice) - 一个简单高效的 systemd 服务管理工具，支持自动创建配置文件并智能适配不同类型的服务。
-- [ai-nav-extension](https://github.com/liyown/ai-nav-extension) - AI Nav 网站提交插件是 [AI Navigation](https://github.com/OpenAISpace/ai-navigation) 项目的配套 Chrome 扩展，用于快速收藏和提交 AI 相关网站。插件采用现代化的设计理念，提供流畅的用户体验和便捷的操作方式。
-- [ai-search4ai-go](https://github.com/liyown/ai-search4ai-go) - Search4AI-Go 是一个用 Go 语言实现的 AI 搜索代理服务，它允许大型语言模型通过 API 调用来获取实时互联网信息
-- [auto-star](https://github.com/liyown/auto-star) - Automatically like GitHub repositories with rate limiting based on gitstarhub
-- [ai-trend-publish](https://github.com/liyown/ai-trend-publish) - TrendPublish: 全自动 AI 内容生成与发布系统 | 微信公众号自动化 | 多源数据抓取 (Twitter/X、网站) | DeepseekAI、千问、讯飞模型 | 智能内容分析排序 | 定时发布 | 多模板支持 | Node.js | TypeScript | AI 技术趋势跟踪工具
-- [devlog-generator](https://github.com/liyown/devlog-generator) - An intelligent development log generator that automatically creates logs from Git commits with AI enhancement support
-- [json-trans](https://github.com/liyown/json-trans) - A tool for translating JSON files from English to Chinese using Baidu And Google Translate API
-- [ai-navigation](https://github.com/liyown/ai-navigation) - AI 导航是一个现代化的人工智能网站导航系统，致力于帮助用户发现、分享和管理优质的 AI 工具与资源。项目采用最新的 Web 技术栈构建，提供流畅的用户体验和强大的管理功能。
-- [model-server](https://github.com/liyown/model-server) - 使用fastapi为AI模型提供推理服务，提供鉴权，错误重试，超时重试，异步任务，任务进度查询，数据校验等
-- [shiro-applet](https://github.com/liyown/shiro-applet) - 适用于mx-sapce的小程序展示端
-- [react-starter](https://github.com/liyown/react-starter) - react-spa初始化项目模板
-- [vue3-Oj-front](https://github.com/liyown/vue3-Oj-front) - 智能oj前端
-- [spring-cloud-sandbox-backend](https://github.com/liyown/spring-cloud-sandbox-backend) - 在线OJ系统中的代码沙箱微服务
-- [spring-cloud-starter](https://github.com/liyown/spring-cloud-starter) - spring cloud 初始化项目
-- [springboot-oj-backend](https://github.com/liyown/springboot-oj-backend)
-- [springboot-starter](https://github.com/liyown/springboot-starter) - 初始化项目
-- [pic-go](https://github.com/liyown/pic-go)
-- [springboot-middlewave-example](https://github.com/liyown/springboot-middlewave-example) - 中间件的使用示例
-- [mkdocs](https://github.com/liyown/mkdocs) - 知识收集、创作、储存、分享
-- [liyown](https://github.com/liyown/liyown)
-- [Addressing-Class-Imbalance-in-Federated-Learning--integrate-impl](https://github.com/liyown/Addressing-Class-Imbalance-in-Federated-Learning--integrate-impl) - The integration of https://doi.org/10.1609/aaai.v35i11.17219 code implementation
-- [get_bibtex](https://github.com/liyown/get_bibtex) - A Python tool for fetching citations from multiple sources.
-- [request](https://github.com/liyown/request)
-- [top-news-study](https://github.com/liyown/top-news-study) - atguigu study project
-- [tomcat-servlet-study](https://github.com/liyown/tomcat-servlet-study) - 一个学习javaweb代码记录
-- [image-super-resolution-course](https://github.com/liyown/image-super-resolution-course) - 超分辨率的一个课程实验
-- [federated-learning-pytorch](https://github.com/liyown/federated-learning-pytorch) - Code for federated learning is easier to understand and modify than large frameworks
-- [watch-free-rtos-course](https://github.com/liyown/watch-free-rtos-course)
-- [transformer-english2chinese-study](https://github.com/liyown/transformer-english2chinese-study)
-- [some-else](https://github.com/liyown/some-else)
-- [verilog-electronic-clock-course](https://github.com/liyown/verilog-electronic-clock-course)
+| Repository | Description | Language | Stars |
+| :--- | :--- | :--- | ---: |
+| [ai-trend-publish](https://github.com/liyown/ai-trend-publish) | TrendPublish: 全自动 AI 内容生成与发布系统 \| 微信公众号自动化 \| 多源数据抓取 (Twitter/X、网站) \| DeepseekAI、千问、讯飞模型 \| 智能内容分析排序 \| 定时发布 \| 多模板支持 \| Node… | TypeScript | 3,279 |
+| [marknative](https://github.com/liyown/marknative) | A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM. | TypeScript | 656 |
+| [ai-navigation](https://github.com/liyown/ai-navigation) | AI 导航是一个现代化的人工智能网站导航系统，致力于帮助用户发现、分享和管理优质的 AI 工具与资源。项目采用最新的 Web 技术栈构建，提供流畅的用户体验和强大的管理功能。 | TypeScript | 132 |
+| [ai-search4ai-go](https://github.com/liyown/ai-search4ai-go) | Search4AI-Go 是一个用 Go 语言实现的 AI 搜索代理服务，它允许大型语言模型通过 API 调用来获取实时互联网信息 | Go | 74 |
+| [XHSSpec](https://github.com/liyown/XHSSpec) | 一套规范驱动 AI 的小红书运营系统——输入主题，AI 帮你写选题、生成文案、设计封面、分析数据、复盘、沉淀知识库、文章系列续写、自动优化等等 | TypeScript | 47 |
+| [nextjs_stream_demo](https://github.com/liyown/nextjs_stream_demo) | Next.js流式传输和Suspense原理演示 📚 从原理到实践，深入解析Next.js流式渲染技术。通过对比演示$RC函数和 self.__next_f队列两种实现方式，帮助开发者理解React现代渲染机制的底层原理。 ✨ 主要特点… | JavaScript | 27 |
+| [get_bibtex](https://github.com/liyown/get_bibtex) | A Python tool for fetching citations from multiple sources. | Python | 17 |
+| [dshx](https://github.com/liyown/dshx) | Build, test, and ship typed DeepSeek Harness plugins — framework, scaffolding, and a verified community Hub. | TypeScript | 8 |
+| [model-server](https://github.com/liyown/model-server) | 使用fastapi为AI模型提供推理服务，提供鉴权，错误重试，超时重试，异步任务，任务进度查询，数据校验等 | Python | 7 |
+| [star-track-action](https://github.com/liyown/star-track-action) | 自动为你的README生成一张的GitHub统计卡片，通过这个GitHub Action展示你的开源贡献和活动数据 | TypeScript | 3 |
+| [img](https://github.com/liyown/img) | Native image workspace for macOS, Windows and Linux. Manage your image storage, process images, sync libraries and repa… | Rust | 3 |
+| [shiroi-deploy](https://github.com/liyown/shiroi-deploy) | 一键部署 Shiroi（Docker Compose + Nginx 反代 + Let's Encrypt HTTPS）。 | Shell | 2 |
+| [json-trans](https://github.com/liyown/json-trans) | A tool for translating JSON files from English to Chinese using Baidu And Google Translate API | Python | 2 |
+| [ai-wordcraft](https://github.com/liyown/ai-wordcraft) | WordCraftAI 是一款基于 Office Add-in 技术的 Microsoft Word 智能插件，采用 React 框架构建，旨在通过 AI 技术提升文档创作效率，提供对话式插入、智能润色和文章生成三大核心功能，帮助用户快速… | TypeScript | 2 |
+| [ai-nav-extension](https://github.com/liyown/ai-nav-extension) | AI Nav 网站提交插件是 [AI Navigation](https://github.com/OpenAISpace/ai-navigation) 项目的配套 Chrome 扩展，用于快速收藏和提交 AI 相关网站。插件采用现代化的… | JavaScript | 2 |
+| [memvault](https://github.com/liyown/memvault) | Local-first conversation archive and memory layer for AI agents | Go | 1 |
+| [git-spread](https://github.com/liyown/git-spread) | A TUI for spreading Git branches, commits, and PRs across release branches. | Go | 1 |
+| [MailRelay](https://github.com/liyown/MailRelay) | Turn authenticated email into safe, auditable automation commands. | Go | 1 |
+| [superpower-enterprise](https://github.com/liyown/superpower-enterprise) | The enterprise augment layer for obra/superpowers. | TypeScript | 1 |
+| [show-projects-action](https://github.com/liyown/show-projects-action) | 一个 GitHub Action，用于在 README 中展示组织或用户的项目列表。 | TypeScript | 1 |
+| [skill-toolkit](https://github.com/liyown/skill-toolkit) | A growing toolkit of reusable AI agent skills | — | 1 |
+| [FlowBFF](https://github.com/liyown/FlowBFF) | FlowBFF 是一个高可配置的 BFF（Backend for Frontend）框架，旨在简化前后端之间的复杂交互，提供灵活的工作流编排能力。通过直观的可视化编辑器，开发者可以轻松设计和配置 API 的工作流逻辑，实现数据聚合、转换、… | — | 1 |
+| [autoservice](https://github.com/liyown/autoservice) | 一个简单高效的 systemd 服务管理工具，支持自动创建配置文件并智能适配不同类型的服务。 | Python | 1 |
+| [shiro-applet](https://github.com/liyown/shiro-applet) | 适用于mx-sapce的小程序展示端 | JavaScript | 1 |
+| [afilmory-edge](https://github.com/liyown/afilmory-edge) | A personal, Cloudflare-native photo gallery derived from Afilmory | TypeScript | — |
+| [vite-study](https://github.com/liyown/vite-study) | Vite 渐进教程与 11 个可运行实验：配置、HMR、构建、插件 Hook、多环境 SSR 与服务端函数编译 | JavaScript | — |
+| [homebrew-tap](https://github.com/liyown/homebrew-tap) | Homebrew formulae for liyown tools, updated by release workflows | Ruby | — |
+| [honor-card](https://github.com/liyown/honor-card) | 可自定义并本地保存的电子工卡页面 | JavaScript | — |
+| [1panel-cli](https://github.com/liyown/1panel-cli) | Independent CLI for remotely managing 1Panel V2 instances | Go | — |
+| [looplane](https://github.com/liyown/looplane) | Loop engineering scaffold for Linear-based local agents. | — | — |
+| [wechat-openclaw](https://github.com/liyown/wechat-openclaw) | OpenClaw 微信接入解析，演示微信通道如何接入、适配并复用宿主 Agent 能力 | TypeScript | — |
+| [mcp-Interactivebrokers](https://github.com/liyown/mcp-Interactivebrokers) | 这是一个基于 FastAPI 和 FastMCP 的 Interactive Brokers API 包装器，提供了简单易用的 REST API 接口来与 Interactive Brokers 进行交互。 | Python | — |
+| [auto-star](https://github.com/liyown/auto-star) | Automatically like GitHub repositories with rate limiting based on gitstarhub | Python | — |
+| [devlog-generator](https://github.com/liyown/devlog-generator) | An intelligent development log generator that automatically creates logs from Git commits with AI enhancement support | TypeScript | — |
 <!--/PROJECTS-->
 
-### 📰 Blog posts
+### Writing
 
 <!-- BLOG-POST-LIST:START -->
-- [T3 Code 是怎么把 Agent 的输出送到 WebSocket 上的？](https://liuyaowen.cn/posts/engineering-toolchain/t3-websocket-agent-events)
-- [一个人同时指挥十几个 Coding Agent，到底该用什么工具？](https://liuyaowen.cn/posts/engineering-toolchain/multi-agent-coding-platforms-comparison)
-- [模块化单体里的 DDD：跨域调用与两种 Service 的分界](https://liuyaowen.cn/posts/software-architecture-design/ddd-modular-monolith-cross-domain-calls-and-two-kinds-of-service)
-- [第六篇：指令集架构与计算机生态](https://liuyaowen.cn/posts/codenotes/isa-and-computer-ecosystem)
-- [第五篇：指令集与 CPU 微架构](https://liuyaowen.cn/posts/codenotes/instruction-set-and-cpu-microarchitecture)
-- [第四篇：x86-64 指令编码](https://liuyaowen.cn/posts/codenotes/x86-64-instruction-encoding)
-- [第三篇：x86-64 指令集基础](https://liuyaowen.cn/posts/codenotes/x86-64-instruction-basics)
-- [第二篇：程序如何变成机器指令](https://liuyaowen.cn/posts/codenotes/how-code-becomes-machine-instructions)
-- [从零理解 x86-64 指令集：第一篇：指令集架构（ISA）的本质](https://liuyaowen.cn/posts/codenotes/x86-64-cpu)
-- [告别“守门”：AI 驱动的现代代码审查工程演进](https://liuyaowen.cn/posts/engineering-toolchain/code-review-in-ai-era)
+- [为什么 Vite、Webpack、Rspack 能实现 @ 别名](https://liyown.com/posts/default/vite-webpack-rspack)
+- [Node.js ESM 模块解析算法理解](https://liyown.com/posts/default/node-js-esm)
+- [从 C++ 到 Rust、Go：把主流编译流程真正串起来](https://liyown.com/posts/default/c-rust-go)
+- [一次诡异的 Spring 循环依赖问题：三级缓存拿到的是原始对象，最终却变成了代理对象](https://liyown.com/posts/default/spring)
+- [从 Linux 网络到 Kubernetes 网络：彻底理解 Pod 是如何通信的](https://liyown.com/posts/default/linux-kubernetes-pod)
+- [一键配置高效终端：zsh + Oh My Zsh + powerlevel10k（零配置上手）](https://liyown.com/posts/default/one-click-setup-zsh-oh-my-zsh-powerlevel10k)
+- [不想再用 puppeteer 了，我写了个 Markdown 渲染引擎](https://liyown.com/posts/default/markdown-rendering-engine-alternative-puppeteer)
+- [Claude 风格的流式 UI，到底是怎么做出来的](https://liyown.com/posts/default/20260317)
+- [图像生成怎么突然把“写字”这件事做对了？](https://liyown.com/posts/default/20260314)
+- [把经验写进仓库：关于 Skills 的一些想法](https://liyown.com/posts/default/experience-skills-thoughts)
 <!-- BLOG-POST-LIST:END -->
 
-### ⚡️ Recent Activity
+### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#84](https://github.com/liyown/ai-trend-publish/pull/84) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-2. 🚀 Published release [TrendPublish v4.0.0-beta.3 — 渠道图片自适应与领域层产物复用](https://github.com/liyown/ai-trend-publish/releases/tag/v4.0.0-beta.3) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-3. 💪 Opened PR [#84](https://github.com/liyown/ai-trend-publish/pull/84) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-4. 🚀 Published release [TrendPublish v4.0.0-beta.2 — 扩展 1.2.0 中英双语](https://github.com/liyown/ai-trend-publish/releases/tag/v4.0.0-beta.2) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-5. 🎉 Merged PR [#83](https://github.com/liyown/ai-trend-publish/pull/83) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-6. 💪 Opened PR [#83](https://github.com/liyown/ai-trend-publish/pull/83) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-7. 🚀 Published release [TrendPublish v4.0.0-beta.1 — 低摩擦上手](https://github.com/liyown/ai-trend-publish/releases/tag/v4.0.0-beta.1) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-8. 🎉 Merged PR [#81](https://github.com/liyown/ai-trend-publish/pull/81) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-9. 💪 Opened PR [#81](https://github.com/liyown/ai-trend-publish/pull/81) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-10. 🎉 Merged PR [#80](https://github.com/liyown/ai-trend-publish/pull/80) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+1. 🚀 Published release [v0.3.9](https://github.com/liyown/skills-registry/releases/tag/v0.3.9) in [liyown/skills-registry](https://github.com/liyown/skills-registry)
+2. 🚀 Published release [v0.3.8](https://github.com/liyown/skills-registry/releases/tag/v0.3.8) in [liyown/skills-registry](https://github.com/liyown/skills-registry)
+3. 🚀 Published release [v0.3.7](https://github.com/liyown/skills-registry/releases/tag/v0.3.7) in [liyown/skills-registry](https://github.com/liyown/skills-registry)
+4. 🚀 Published release [v0.3.6](https://github.com/liyown/skills-registry/releases/tag/v0.3.6) in [liyown/skills-registry](https://github.com/liyown/skills-registry)
+5. 🚀 Published release [v0.3.5](https://github.com/liyown/skills-registry/releases/tag/v0.3.5) in [liyown/skills-registry](https://github.com/liyown/skills-registry)
+6. 🚀 Published release [v0.3.4](https://github.com/liyown/skills-registry/releases/tag/v0.3.4) in [liyown/skills-registry](https://github.com/liyown/skills-registry)
+7. 🚀 Published release [v0.3.3](https://github.com/liyown/skills-registry/releases/tag/v0.3.3) in [liyown/skills-registry](https://github.com/liyown/skills-registry)
+8. 🚀 Published release [v0.3.2](https://github.com/liyown/skills-registry/releases/tag/v0.3.2) in [liyown/skills-registry](https://github.com/liyown/skills-registry)
+9. 🚀 Published release [v0.3.1](https://github.com/liyown/skills-registry/releases/tag/v0.3.1) in [liyown/skills-registry](https://github.com/liyown/skills-registry)
+10. 🎉 Merged PR [#408](https://github.com/TanStack/ai/pull/408) in [TanStack/ai](https://github.com/TanStack/ai)
 <!--END_SECTION:activity-->
 
-[![GitHub Roast](https://githubroast.dev/api/card/liyown)](https://githubroast.dev/u/liyown)
+---
 
-### 🤝🏻 Connect with Me
+[BecomeOPC](https://becomeopc.com) · [Blog](https://liyown.com) · [dshx.io](https://dshx.io) · [Homebrew Tap](https://github.com/liyown/homebrew-tap) · [Email](mailto:liuyaowen.smile@gmail.com)
 
-<p align="center">
+<details>
+<summary>Sponsor</summary>
 
-<a href="mailto:liuyaowen.smile@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-liuyaowen.smile@gmail.com-blue?style=flat-square&logo=gmail"></a>
+<br />
 
-</p>
+<img src="image/liuyaowen.jpg" alt="赞赏码" width="220" />
 
-<img src="https://komarev.com/ghpvc/?username=liyown&label=Profile%20views&color=0e75b6&style=flat" alt="liyown" />
-<img src="https://media.giphy.com/media/dxn6fRlTIShoeBr69N/giphy.gif" width="30">
-
-<div align="center">
-
-### 🎁 赞赏支持
-
-如果我的项目对您有帮助，欢迎赞赏支持！
-
-<img src="image/liuyaowen.jpg" alt="赞赏码" width="300px" style="border-radius: 8px; margin: 15px 0;" />
-
-</div>
-
+</details>
