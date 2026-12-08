@@ -88,16 +88,16 @@ Also creating **[dshx.io](https://dshx.io)** and open-source software across Typ
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v0.3.9](https://github.com/liyown/skills-registry/releases/tag/v0.3.9) in [liyown/skills-registry](https://github.com/liyown/skills-registry)
-2. 🚀 Published release [v0.3.8](https://github.com/liyown/skills-registry/releases/tag/v0.3.8) in [liyown/skills-registry](https://github.com/liyown/skills-registry)
-3. 🚀 Published release [v0.3.7](https://github.com/liyown/skills-registry/releases/tag/v0.3.7) in [liyown/skills-registry](https://github.com/liyown/skills-registry)
-4. 🚀 Published release [v0.3.6](https://github.com/liyown/skills-registry/releases/tag/v0.3.6) in [liyown/skills-registry](https://github.com/liyown/skills-registry)
-5. 🚀 Published release [v0.3.5](https://github.com/liyown/skills-registry/releases/tag/v0.3.5) in [liyown/skills-registry](https://github.com/liyown/skills-registry)
-6. 🚀 Published release [v0.3.4](https://github.com/liyown/skills-registry/releases/tag/v0.3.4) in [liyown/skills-registry](https://github.com/liyown/skills-registry)
-7. 🚀 Published release [v0.3.3](https://github.com/liyown/skills-registry/releases/tag/v0.3.3) in [liyown/skills-registry](https://github.com/liyown/skills-registry)
-8. 🚀 Published release [v0.3.2](https://github.com/liyown/skills-registry/releases/tag/v0.3.2) in [liyown/skills-registry](https://github.com/liyown/skills-registry)
-9. 🚀 Published release [v0.3.1](https://github.com/liyown/skills-registry/releases/tag/v0.3.1) in [liyown/skills-registry](https://github.com/liyown/skills-registry)
-10. 🎉 Merged PR [#408](https://github.com/TanStack/ai/pull/408) in [TanStack/ai](https://github.com/TanStack/ai)
+1. 🎉 Merged PR [#84](https://github.com/liyown/ai-trend-publish/pull/84) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+2. 🚀 Published release [TrendPublish v4.0.0-beta.3 — 渠道图片自适应与领域层产物复用](https://github.com/liyown/ai-trend-publish/releases/tag/v4.0.0-beta.3) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+3. 💪 Opened PR [#84](https://github.com/liyown/ai-trend-publish/pull/84) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+4. 🚀 Published release [TrendPublish v4.0.0-beta.2 — 扩展 1.2.0 中英双语](https://github.com/liyown/ai-trend-publish/releases/tag/v4.0.0-beta.2) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+5. 🎉 Merged PR [#83](https://github.com/liyown/ai-trend-publish/pull/83) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+6. 💪 Opened PR [#83](https://github.com/liyown/ai-trend-publish/pull/83) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+7. 🚀 Published release [TrendPublish v4.0.0-beta.1 — 低摩擦上手](https://github.com/liyown/ai-trend-publish/releases/tag/v4.0.0-beta.1) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+8. 🎉 Merged PR [#81](https://github.com/liyown/ai-trend-publish/pull/81) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+9. 💪 Opened PR [#81](https://github.com/liyown/ai-trend-publish/pull/81) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+10. 🎉 Merged PR [#80](https://github.com/liyown/ai-trend-publish/pull/80) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
 <!--END_SECTION:activity-->
 
 ---
