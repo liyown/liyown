@@ -73,16 +73,16 @@ Also creating **[dshx.io](https://dshx.io)** and open-source software across Typ
 ### Writing
 
 <!-- BLOG-POST-LIST:START -->
-- [为什么 Vite、Webpack、Rspack 能实现 @ 别名](https://liyown.com/posts/default/vite-webpack-rspack)
-- [Node.js ESM 模块解析算法理解](https://liyown.com/posts/default/node-js-esm)
-- [从 C++ 到 Rust、Go：把主流编译流程真正串起来](https://liyown.com/posts/default/c-rust-go)
-- [一次诡异的 Spring 循环依赖问题：三级缓存拿到的是原始对象，最终却变成了代理对象](https://liyown.com/posts/default/spring)
-- [从 Linux 网络到 Kubernetes 网络：彻底理解 Pod 是如何通信的](https://liyown.com/posts/default/linux-kubernetes-pod)
-- [一键配置高效终端：zsh + Oh My Zsh + powerlevel10k（零配置上手）](https://liyown.com/posts/default/one-click-setup-zsh-oh-my-zsh-powerlevel10k)
-- [不想再用 puppeteer 了，我写了个 Markdown 渲染引擎](https://liyown.com/posts/default/markdown-rendering-engine-alternative-puppeteer)
-- [Claude 风格的流式 UI，到底是怎么做出来的](https://liyown.com/posts/default/20260317)
-- [图像生成怎么突然把“写字”这件事做对了？](https://liyown.com/posts/default/20260314)
-- [把经验写进仓库：关于 Skills 的一些想法](https://liyown.com/posts/default/experience-skills-thoughts)
+- [T3 Code 是怎么把 Agent 的输出送到 WebSocket 上的？](https://liyown.com/posts/engineering-toolchain/t3-websocket-agent-events)
+- [一个人同时指挥十几个 Coding Agent，到底该用什么工具？](https://liyown.com/posts/engineering-toolchain/multi-agent-coding-platforms-comparison)
+- [模块化单体里的 DDD：跨域调用与两种 Service 的分界](https://liyown.com/posts/software-architecture-design/ddd-modular-monolith-cross-domain-calls-and-two-kinds-of-service)
+- [第六篇：指令集架构与计算机生态](https://liyown.com/posts/codenotes/isa-and-computer-ecosystem)
+- [第五篇：指令集与 CPU 微架构](https://liyown.com/posts/codenotes/instruction-set-and-cpu-microarchitecture)
+- [第四篇：x86-64 指令编码](https://liyown.com/posts/codenotes/x86-64-instruction-encoding)
+- [第三篇：x86-64 指令集基础](https://liyown.com/posts/codenotes/x86-64-instruction-basics)
+- [第二篇：程序如何变成机器指令](https://liyown.com/posts/codenotes/how-code-becomes-machine-instructions)
+- [从零理解 x86-64 指令集：第一篇：指令集架构（ISA）的本质](https://liyown.com/posts/codenotes/x86-64-cpu)
+- [告别“守门”：AI 驱动的现代代码审查工程演进](https://liyown.com/posts/engineering-toolchain/code-review-in-ai-era)
 <!-- BLOG-POST-LIST:END -->
 
 ### Recent Activity
