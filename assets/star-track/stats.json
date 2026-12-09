@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceKey": "78d9b481aa83d5ec",
-  "collectedAt": "2026-12-08T10:44:26.563Z",
+  "collectedAt": "2026-12-09T10:59:15.430Z",
   "window": {
-    "from": "2025-12-08T10:44:26.563Z",
-    "to": "2026-12-08T10:44:26.563Z"
+    "from": "2025-12-09T10:59:15.430Z",
+    "to": "2026-12-09T10:59:15.430Z"
   },
   "scope": {
     "username": "liyown",
@@ -19,16 +19,12 @@
     "followers": 48,
     "following": 4,
     "contributedTo": 54,
-    "contributions": 529,
+    "contributions": 530,
     "commits": 417,
     "issues": 6,
     "pullRequests": 35,
     "reviews": 1,
     "calendar": [
-      {
-        "date": "2025-12-08",
-        "count": 0
-      },
       {
         "date": "2025-12-09",
         "count": 0
@@ -883,7 +879,7 @@
       },
       {
         "date": "2026-07-10",
-        "count": 15
+        "count": 14
       },
       {
         "date": "2026-07-11",
@@ -1303,7 +1299,7 @@
       },
       {
         "date": "2026-10-23",
-        "count": 29
+        "count": 28
       },
       {
         "date": "2026-10-24",
@@ -1488,6 +1484,10 @@
       {
         "date": "2026-12-08",
         "count": 4
+      },
+      {
+        "date": "2026-12-09",
+        "count": 3
       }
     ]
   },
@@ -1535,8 +1535,8 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2694,
-      "forks": 333,
+      "stars": 2696,
+      "forks": 334,
       "watchers": 5,
       "issues": 119,
       "closedIssues": 85,
@@ -1673,24 +1673,6 @@
       "createdAt": "2025-02-21T02:06:34Z"
     },
     {
-      "name": "ai-navigation",
-      "owner": "liyown",
-      "fullName": "liyown/ai-navigation",
-      "description": "A curated directory and management platform for discovering and sharing AI tools.",
-      "url": "https://github.com/liyown/ai-navigation",
-      "language": "TypeScript",
-      "stars": 132,
-      "forks": 69,
-      "watchers": 2,
-      "issues": 3,
-      "closedIssues": 3,
-      "pullRequests": 6,
-      "mergedPullRequests": 4,
-      "isFork": false,
-      "isArchived": false,
-      "createdAt": "2024-12-03T03:51:51Z"
-    },
-    {
       "name": "ai-search4ai-go",
       "owner": "liyown",
       "fullName": "liyown/ai-search4ai-go",
@@ -1715,7 +1697,7 @@
       "description": "Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing.",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3280,
+      "stars": 3282,
       "forks": 461,
       "watchers": 22,
       "issues": 54,
@@ -1941,24 +1923,6 @@
       "isFork": false,
       "isArchived": false,
       "createdAt": "2023-05-29T08:35:11Z"
-    },
-    {
-      "name": "img",
-      "owner": "liyown",
-      "fullName": "liyown/img",
-      "description": "Native image workspace for macOS, Windows and Linux. Manage your image storage, process images, sync libraries and repair article links. Rust desktop, CLI and Agent Skill.",
-      "url": "https://github.com/liyown/img",
-      "language": "Rust",
-      "stars": 3,
-      "forks": 0,
-      "watchers": 0,
-      "issues": 1,
-      "closedIssues": 0,
-      "pullRequests": 0,
-      "mergedPullRequests": 0,
-      "isFork": false,
-      "isArchived": false,
-      "createdAt": "2026-07-10T08:09:23Z"
     },
     {
       "name": "json-trans",
@@ -2599,7 +2563,7 @@
       "description": "Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing.",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3280,
+      "stars": 3282,
       "forks": 461,
       "watchers": 22,
       "issues": 54,
@@ -2617,8 +2581,8 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2694,
-      "forks": 333,
+      "stars": 2696,
+      "forks": 334,
       "watchers": 5,
       "issues": 119,
       "closedIssues": 85,
@@ -2648,23 +2612,22 @@
     }
   ],
   "totals": {
-    "stars": 7014,
-    "repositories": 61,
-    "forks": 945,
-    "watchers": 66,
-    "issues": 200,
-    "pullRequests": 261,
-    "issueCloseRate": 77.5,
-    "prMergeRate": 73.18007662835248,
+    "stars": 6883,
+    "repositories": 59,
+    "forks": 877,
+    "watchers": 64,
+    "issues": 196,
+    "pullRequests": 255,
+    "issueCloseRate": 77.55102040816327,
+    "prMergeRate": 73.33333333333333,
     "topLanguage": "TypeScript",
     "languages": {
-      "TypeScript": 15,
+      "TypeScript": 14,
       "Dockerfile": 1,
       "Go": 5,
       "Python": 10,
       "JavaScript": 6,
       "Ruby": 1,
-      "Rust": 1,
       "Shell": 1,
       "C": 2,
       "Java": 7,
@@ -2673,20 +2636,20 @@
   },
   "rating": {
     "version": "v2",
-    "grade": "SSS",
-    "score": 5050,
-    "nextGrade": null,
-    "nextScore": null,
-    "progress": 1,
+    "grade": "SS+",
+    "score": 4969,
+    "nextGrade": "SSS",
+    "nextScore": 5000,
+    "progress": 0.9793333333333333,
     "breakdown": {
-      "repositories": 61,
-      "stars": 3507,
+      "repositories": 59,
+      "stars": 3441.5,
       "commits": 41.7,
       "issues": 0.3,
       "pullRequests": 3.5,
       "followers": 14.4,
       "contributedRepositories": 108,
-      "forks": 189,
+      "forks": 175.4,
       "starMilestone": 1000,
       "averageStars": 100,
       "longevity": 25
