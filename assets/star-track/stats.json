@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceKey": "78d9b481aa83d5ec",
-  "collectedAt": "2026-12-09T10:59:15.430Z",
+  "collectedAt": "2026-12-10T14:12:49.071Z",
   "window": {
-    "from": "2025-12-09T10:59:15.430Z",
-    "to": "2026-12-09T10:59:15.430Z"
+    "from": "2025-12-10T14:12:49.071Z",
+    "to": "2026-12-10T14:12:49.071Z"
   },
   "scope": {
     "username": "liyown",
@@ -19,16 +19,12 @@
     "followers": 48,
     "following": 4,
     "contributedTo": 54,
-    "contributions": 530,
+    "contributions": 538,
     "commits": 417,
     "issues": 6,
     "pullRequests": 35,
     "reviews": 1,
     "calendar": [
-      {
-        "date": "2025-12-09",
-        "count": 0
-      },
       {
         "date": "2025-12-10",
         "count": 0
@@ -1487,7 +1483,11 @@
       },
       {
         "date": "2026-12-09",
-        "count": 3
+        "count": 5
+      },
+      {
+        "date": "2026-12-10",
+        "count": 6
       }
     ]
   },
@@ -1535,8 +1535,8 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2696,
-      "forks": 334,
+      "stars": 2699,
+      "forks": 335,
       "watchers": 5,
       "issues": 119,
       "closedIssues": 85,
@@ -1702,7 +1702,7 @@
       "watchers": 22,
       "issues": 54,
       "closedIssues": 53,
-      "pullRequests": 24,
+      "pullRequests": 25,
       "mergedPullRequests": 16,
       "isFork": false,
       "isArchived": false,
@@ -2568,7 +2568,7 @@
       "watchers": 22,
       "issues": 54,
       "closedIssues": 53,
-      "pullRequests": 24,
+      "pullRequests": 25,
       "mergedPullRequests": 16,
       "isFork": false,
       "isArchived": false,
@@ -2581,8 +2581,8 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2696,
-      "forks": 334,
+      "stars": 2699,
+      "forks": 335,
       "watchers": 5,
       "issues": 119,
       "closedIssues": 85,
@@ -2612,14 +2612,14 @@
     }
   ],
   "totals": {
-    "stars": 6883,
+    "stars": 6886,
     "repositories": 59,
-    "forks": 877,
+    "forks": 878,
     "watchers": 64,
     "issues": 196,
-    "pullRequests": 255,
+    "pullRequests": 256,
     "issueCloseRate": 77.55102040816327,
-    "prMergeRate": 73.33333333333333,
+    "prMergeRate": 73.046875,
     "topLanguage": "TypeScript",
     "languages": {
       "TypeScript": 14,
@@ -2637,19 +2637,19 @@
   "rating": {
     "version": "v2",
     "grade": "SS+",
-    "score": 4969,
+    "score": 4971,
     "nextGrade": "SSS",
     "nextScore": 5000,
-    "progress": 0.9793333333333333,
+    "progress": 0.9806666666666667,
     "breakdown": {
       "repositories": 59,
-      "stars": 3441.5,
+      "stars": 3443,
       "commits": 41.7,
       "issues": 0.3,
       "pullRequests": 3.5,
       "followers": 14.4,
       "contributedRepositories": 108,
-      "forks": 175.4,
+      "forks": 175.6,
       "starMilestone": 1000,
       "averageStars": 100,
       "longevity": 25
