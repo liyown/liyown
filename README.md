@@ -71,6 +71,7 @@ Also creating **[dshx.io](https://dshx.io)** and open-source software across Typ
 ### Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [为什么别人的白灰好看](https://liyown.com/posts/web-typescript/why-others-white-gray-looks-good)
 - [T3 Code 是怎么把 Agent 的输出送到 WebSocket 上的？](https://liyown.com/posts/engineering-toolchain/t3-websocket-agent-events)
 - [一个人同时指挥十几个 Coding Agent，到底该用什么工具？](https://liyown.com/posts/engineering-toolchain/multi-agent-coding-platforms-comparison)
 - [模块化单体里的 DDD：跨域调用与两种 Service 的分界](https://liyown.com/posts/software-architecture-design/ddd-modular-monolith-cross-domain-calls-and-two-kinds-of-service)
@@ -80,7 +81,6 @@ Also creating **[dshx.io](https://dshx.io)** and open-source software across Typ
 - [第三篇：x86-64 指令集基础](https://liyown.com/posts/codenotes/x86-64-instruction-basics)
 - [第二篇：程序如何变成机器指令](https://liyown.com/posts/codenotes/how-code-becomes-machine-instructions)
 - [从零理解 x86-64 指令集：第一篇：指令集架构（ISA）的本质](https://liyown.com/posts/codenotes/x86-64-cpu)
-- [告别“守门”：AI 驱动的现代代码审查工程演进](https://liyown.com/posts/engineering-toolchain/code-review-in-ai-era)
 <!-- BLOG-POST-LIST:END -->
 
 ### Recent Activity
