@@ -71,6 +71,8 @@ Also creating **[dshx.io](https://dshx.io)** and open-source software across Typ
 ### Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [我让 AI Agent 直接整理我的 Chrome 书签](https://liyown.com/posts/agent-llm-engineering/ai-agent-organize-chrome-bookmarks)
+- [好写作只能由你写：读 Addy Osmani《Good Writing, With or Without an Agent》](https://liyown.com/posts/agent-llm-engineering/good-writing-with-or-without-an-agent)
 - [为什么别人的白灰好看](https://liyown.com/posts/web-typescript/why-others-white-gray-looks-good)
 - [T3 Code 是怎么把 Agent 的输出送到 WebSocket 上的？](https://liyown.com/posts/engineering-toolchain/t3-websocket-agent-events)
 - [一个人同时指挥十几个 Coding Agent，到底该用什么工具？](https://liyown.com/posts/engineering-toolchain/multi-agent-coding-platforms-comparison)
@@ -79,8 +81,6 @@ Also creating **[dshx.io](https://dshx.io)** and open-source software across Typ
 - [第五篇：指令集与 CPU 微架构](https://liyown.com/posts/codenotes/instruction-set-and-cpu-microarchitecture)
 - [第四篇：x86-64 指令编码](https://liyown.com/posts/codenotes/x86-64-instruction-encoding)
 - [第三篇：x86-64 指令集基础](https://liyown.com/posts/codenotes/x86-64-instruction-basics)
-- [第二篇：程序如何变成机器指令](https://liyown.com/posts/codenotes/how-code-becomes-machine-instructions)
-- [从零理解 x86-64 指令集：第一篇：指令集架构（ISA）的本质](https://liyown.com/posts/codenotes/x86-64-cpu)
 <!-- BLOG-POST-LIST:END -->
 
 ### Recent Activity
