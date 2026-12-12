@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceKey": "78d9b481aa83d5ec",
-  "collectedAt": "2026-12-12T08:15:01.069Z",
+  "collectedAt": "2026-12-12T14:36:12.416Z",
   "window": {
-    "from": "2025-12-12T08:15:01.069Z",
-    "to": "2026-12-12T08:15:01.069Z"
+    "from": "2025-12-12T14:36:12.416Z",
+    "to": "2026-12-12T14:36:12.416Z"
   },
   "scope": {
     "username": "liyown",
@@ -19,8 +19,8 @@
     "followers": 48,
     "following": 4,
     "contributedTo": 54,
-    "contributions": 565,
-    "commits": 418,
+    "contributions": 571,
+    "commits": 424,
     "issues": 6,
     "pullRequests": 36,
     "reviews": 1,
@@ -1487,7 +1487,7 @@
       },
       {
         "date": "2026-12-12",
-        "count": 4
+        "count": 10
       }
     ]
   },
@@ -2625,7 +2625,7 @@
     "breakdown": {
       "repositories": 58,
       "stars": 3444,
-      "commits": 41.8,
+      "commits": 42.4,
       "issues": 0.3,
       "pullRequests": 3.6,
       "followers": 14.4,
