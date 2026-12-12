@@ -58,7 +58,6 @@ Also creating **[dshx.io](https://dshx.io)** and open-source software across Typ
 | [shiro-applet](https://github.com/liyown/shiro-applet) | Mini-program client for mx-space. | JavaScript | 1 |
 | [afilmory-edge](https://github.com/liyown/afilmory-edge) | A personal, Cloudflare-native photo gallery derived from Afilmory | TypeScript | — |
 | [vite-study](https://github.com/liyown/vite-study) | Vite 渐进教程与 11 个可运行实验：配置、HMR、构建、插件 Hook、多环境 SSR 与服务端函数编译 | JavaScript | — |
-| [homebrew-tap](https://github.com/liyown/homebrew-tap) | Homebrew formulae for liyown tools, updated by release workflows | Ruby | — |
 | [honor-card](https://github.com/liyown/honor-card) | 可自定义并本地保存的电子工卡页面 | JavaScript | — |
 | [1panel-cli](https://github.com/liyown/1panel-cli) | Independent CLI for remotely managing 1Panel V2 instances | Go | — |
 | [looplane](https://github.com/liyown/looplane) | Loop engineering scaffold for Linear-based local agents. | — | — |
@@ -100,7 +99,7 @@ Also creating **[dshx.io](https://dshx.io)** and open-source software across Typ
 
 ---
 
-[BecomeOPC](https://becomeopc.com) · [Blog](https://liyown.com) · [dshx.io](https://dshx.io) · [Homebrew Tap](https://github.com/liyown/homebrew-tap) · [Email](mailto:liuyaowen.smile@gmail.com)
+[BecomeOPC](https://becomeopc.com) · [Blog](https://liyown.com) · [dshx.io](https://dshx.io) · [Homebrew Tap](https://github.com/becomeopc/homebrew-tap) · [Email](mailto:liuyaowen.smile@gmail.com)
 
 <details>
 <summary>Sponsor</summary>
