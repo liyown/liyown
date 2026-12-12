@@ -34,21 +34,21 @@ Also creating **[dshx.io](https://dshx.io)** and open-source software across Typ
 <!--PROJECTS-->
 | Repository | Description | Language | Stars |
 | :--- | :--- | :--- | ---: |
-| [ai-trend-publish](https://github.com/liyown/ai-trend-publish) | Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing. | TypeScript | 3,283 |
+| [ai-trend-publish](https://github.com/liyown/ai-trend-publish) | Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing. | TypeScript | 3,282 |
 | [marknative](https://github.com/liyown/marknative) | A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM. | TypeScript | 656 |
 | [ai-search4ai-go](https://github.com/liyown/ai-search4ai-go) | A Go search proxy enabling LLMs to fetch real-time web information via API. | Go | 75 |
 | [XHSSpec](https://github.com/liyown/XHSSpec) | Spec-driven AI workflow for Xiaohongshu: ideation, copywriting, cover generation, and analytics. | TypeScript | 47 |
 | [nextjs_stream_demo](https://github.com/liyown/nextjs_stream_demo) | Interactive breakdown of Next.js streaming SSR and Suspense internals ($RC and self.__next_f). | JavaScript | 25 |
 | [get_bibtex](https://github.com/liyown/get_bibtex) | A Python tool for fetching citations from multiple sources. | Python | 17 |
-| [dshx](https://github.com/liyown/dshx) | Build, test, and ship typed DeepSeek Harness plugins — framework, scaffolding, and a verified community Hub. | TypeScript | 8 |
+| [dshx](https://github.com/liyown/dshx) | Build, test, and ship typed DeepSeek Harness plugins — framework, scaffolding, and a verified community Hub. | TypeScript | 9 |
 | [model-server](https://github.com/liyown/model-server) | FastAPI inference server for AI models with auth, retries, async tasks, and progress tracking. | Python | 7 |
 | [star-track-action](https://github.com/liyown/star-track-action) | Generate minimal, theme-aware GitHub open-source profile SVG cards via GitHub Actions. | TypeScript | 3 |
 | [shiroi-deploy](https://github.com/liyown/shiroi-deploy) | 一键部署 Shiroi（Docker Compose + Nginx 反代 + Let's Encrypt HTTPS）。 | Shell | 2 |
 | [json-trans](https://github.com/liyown/json-trans) | A tool for translating JSON files from English to Chinese using Baidu And Google Translate API | Python | 2 |
 | [ai-wordcraft](https://github.com/liyown/ai-wordcraft) | WordCraftAI 是一款基于 Office Add-in 技术的 Microsoft Word 智能插件，采用 React 框架构建，旨在通过 AI 技术提升文档创作效率，提供对话式插入、智能润色和文章生成三大核心功能，帮助用户快速生成、优化和定制高质量文档内容。 | TypeScript | 2 |
 | [ai-nav-extension](https://github.com/liyown/ai-nav-extension) | Companion Chrome extension for AI Navigation to bookmark and submit AI tools in one click. | JavaScript | 2 |
-| [show-projects-action](https://github.com/liyown/show-projects-action) | A GitHub Action to render user or organization repositories in README as a sortable list or table. | TypeScript | 1 |
 | [memvault](https://github.com/liyown/memvault) | Local-first conversation archive and memory layer for AI agents | Go | 1 |
+| [show-projects-action](https://github.com/liyown/show-projects-action) | A GitHub Action to render user or organization repositories in README as a sortable list or table. | TypeScript | 1 |
 | [git-spread](https://github.com/liyown/git-spread) | A TUI for spreading Git branches, commits, and PRs across release branches. | Go | 1 |
 | [MailRelay](https://github.com/liyown/MailRelay) | Turn authenticated email into safe, auditable automation commands. | Go | 1 |
 | [superpower-enterprise](https://github.com/liyown/superpower-enterprise) | The enterprise augment layer for obra/superpowers. | TypeScript | 1 |
