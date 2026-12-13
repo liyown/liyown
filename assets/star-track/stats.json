@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceKey": "78d9b481aa83d5ec",
-  "collectedAt": "2026-12-12T14:36:12.416Z",
+  "collectedAt": "2026-12-13T13:04:46.237Z",
   "window": {
-    "from": "2025-12-12T14:36:12.416Z",
-    "to": "2026-12-12T14:36:12.416Z"
+    "from": "2025-12-13T13:04:46.237Z",
+    "to": "2026-12-13T13:04:46.237Z"
   },
   "scope": {
     "username": "liyown",
@@ -18,21 +18,13 @@
     "createdAt": "2019-09-19T05:18:46Z",
     "followers": 48,
     "following": 4,
-    "contributedTo": 54,
-    "contributions": 571,
-    "commits": 424,
+    "contributedTo": 55,
+    "contributions": 618,
+    "commits": 430,
     "issues": 6,
-    "pullRequests": 36,
+    "pullRequests": 43,
     "reviews": 1,
     "calendar": [
-      {
-        "date": "2025-12-12",
-        "count": 0
-      },
-      {
-        "date": "2025-12-13",
-        "count": 0
-      },
       {
         "date": "2025-12-14",
         "count": 0
@@ -1488,6 +1480,10 @@
       {
         "date": "2026-12-12",
         "count": 10
+      },
+      {
+        "date": "2026-12-13",
+        "count": 47
       }
     ]
   },
@@ -1535,7 +1531,7 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2700,
+      "stars": 2701,
       "forks": 336,
       "watchers": 5,
       "issues": 119,
@@ -1702,8 +1698,8 @@
       "watchers": 22,
       "issues": 54,
       "closedIssues": 53,
-      "pullRequests": 25,
-      "mergedPullRequests": 16,
+      "pullRequests": 28,
+      "mergedPullRequests": 20,
       "isFork": false,
       "isArchived": false,
       "createdAt": "2025-01-13T12:32:39Z"
@@ -2026,7 +2022,7 @@
       "watchers": 0,
       "issues": 0,
       "closedIssues": 0,
-      "pullRequests": 1,
+      "pullRequests": 2,
       "mergedPullRequests": 1,
       "isFork": false,
       "isArchived": false,
@@ -2550,8 +2546,8 @@
       "watchers": 22,
       "issues": 54,
       "closedIssues": 53,
-      "pullRequests": 25,
-      "mergedPullRequests": 16,
+      "pullRequests": 28,
+      "mergedPullRequests": 20,
       "isFork": false,
       "isArchived": false,
       "createdAt": "2025-01-13T12:32:39Z"
@@ -2563,7 +2559,7 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2700,
+      "stars": 2701,
       "forks": 336,
       "watchers": 5,
       "issues": 119,
@@ -2594,14 +2590,14 @@
     }
   ],
   "totals": {
-    "stars": 6888,
+    "stars": 6889,
     "repositories": 58,
     "forks": 877,
     "watchers": 64,
     "issues": 196,
-    "pullRequests": 257,
+    "pullRequests": 261,
     "issueCloseRate": 77.55102040816327,
-    "prMergeRate": 73.15175097276264,
+    "prMergeRate": 73.5632183908046,
     "topLanguage": "TypeScript",
     "languages": {
       "TypeScript": 14,
@@ -2618,18 +2614,18 @@
   "rating": {
     "version": "v2",
     "grade": "SS+",
-    "score": 4971,
+    "score": 4975,
     "nextGrade": "SSS",
     "nextScore": 5000,
-    "progress": 0.9806666666666667,
+    "progress": 0.9833333333333333,
     "breakdown": {
       "repositories": 58,
-      "stars": 3444,
-      "commits": 42.4,
+      "stars": 3444.5,
+      "commits": 43,
       "issues": 0.3,
-      "pullRequests": 3.6,
+      "pullRequests": 4.3,
       "followers": 14.4,
-      "contributedRepositories": 108,
+      "contributedRepositories": 110,
       "forks": 175.4,
       "starMilestone": 1000,
       "averageStars": 100,
