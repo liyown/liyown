@@ -85,16 +85,16 @@ Also creating **[dshx.io](https://dshx.io)** and open-source software across Typ
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#1](https://github.com/becomeopc/img/issues/1) in [becomeopc/img](https://github.com/becomeopc/img)
-2. 🗣 Commented on [#1](https://github.com/becomeopc/img/issues/1#issuecomment-7649622602) in [becomeopc/img](https://github.com/becomeopc/img)
-3. 🎉 Merged PR [#1](https://github.com/liyown/memvault/pull/1) in [liyown/memvault](https://github.com/liyown/memvault)
-4. 💪 Opened PR [#1](https://github.com/liyown/memvault/pull/1) in [liyown/memvault](https://github.com/liyown/memvault)
-5. 🎉 Merged PR [#84](https://github.com/liyown/ai-trend-publish/pull/84) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-6. 🚀 Published release [TrendPublish v4.0.0-beta.3 — 渠道图片自适应与领域层产物复用](https://github.com/liyown/ai-trend-publish/releases/tag/v4.0.0-beta.3) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-7. 💪 Opened PR [#84](https://github.com/liyown/ai-trend-publish/pull/84) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-8. 🚀 Published release [TrendPublish v4.0.0-beta.2 — 扩展 1.2.0 中英双语](https://github.com/liyown/ai-trend-publish/releases/tag/v4.0.0-beta.2) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-9. 🎉 Merged PR [#83](https://github.com/liyown/ai-trend-publish/pull/83) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-10. 💪 Opened PR [#83](https://github.com/liyown/ai-trend-publish/pull/83) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+1. 🎉 Merged PR [#1](https://github.com/becomeopc/homebrew-tap/pull/1) in [becomeopc/homebrew-tap](https://github.com/becomeopc/homebrew-tap)
+2. 🎉 Merged PR [#4](https://github.com/becomeopc/img/pull/4) in [becomeopc/img](https://github.com/becomeopc/img)
+3. 💪 Opened PR [#4](https://github.com/becomeopc/img/pull/4) in [becomeopc/img](https://github.com/becomeopc/img)
+4. 🎉 Merged PR [#89](https://github.com/liyown/ai-trend-publish/pull/89) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+5. 🎉 Merged PR [#2](https://github.com/becomeopc/img/pull/2) in [becomeopc/img](https://github.com/becomeopc/img)
+6. 💪 Opened PR [#89](https://github.com/liyown/ai-trend-publish/pull/89) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+7. 🎉 Merged PR [#88](https://github.com/liyown/ai-trend-publish/pull/88) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+8. 💪 Opened PR [#1](https://github.com/becomeopc/homebrew-tap/pull/1) in [becomeopc/homebrew-tap](https://github.com/becomeopc/homebrew-tap)
+9. 💪 Opened PR [#88](https://github.com/liyown/ai-trend-publish/pull/88) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+10. 💪 Opened PR [#2](https://github.com/becomeopc/img/pull/2) in [becomeopc/img](https://github.com/becomeopc/img)
 <!--END_SECTION:activity-->
 
 ---
