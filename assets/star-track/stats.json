@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceKey": "78d9b481aa83d5ec",
-  "collectedAt": "2026-12-15T19:21:46.446Z",
+  "collectedAt": "2026-12-16T11:39:00.481Z",
   "window": {
-    "from": "2025-12-15T19:21:46.446Z",
-    "to": "2026-12-15T19:21:46.446Z"
+    "from": "2025-12-16T11:39:00.481Z",
+    "to": "2026-12-16T11:39:00.481Z"
   },
   "scope": {
     "username": "liyown",
@@ -19,16 +19,12 @@
     "followers": 48,
     "following": 4,
     "contributedTo": 55,
-    "contributions": 673,
+    "contributions": 682,
     "commits": 441,
     "issues": 6,
     "pullRequests": 54,
     "reviews": 1,
     "calendar": [
-      {
-        "date": "2025-12-15",
-        "count": 0
-      },
       {
         "date": "2025-12-16",
         "count": 0
@@ -1488,6 +1484,10 @@
       {
         "date": "2026-12-15",
         "count": 6
+      },
+      {
+        "date": "2026-12-16",
+        "count": 9
       }
     ]
   },
@@ -1535,11 +1535,11 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2702,
+      "stars": 2701,
       "forks": 336,
       "watchers": 5,
-      "issues": 119,
-      "closedIssues": 85,
+      "issues": 118,
+      "closedIssues": 84,
       "pullRequests": 178,
       "mergedPullRequests": 146,
       "isFork": false,
@@ -1698,7 +1698,7 @@
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
       "stars": 3287,
-      "forks": 461,
+      "forks": 460,
       "watchers": 22,
       "issues": 54,
       "closedIssues": 53,
@@ -2546,7 +2546,7 @@
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
       "stars": 3287,
-      "forks": 461,
+      "forks": 460,
       "watchers": 22,
       "issues": 54,
       "closedIssues": 53,
@@ -2563,11 +2563,11 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2702,
+      "stars": 2701,
       "forks": 336,
       "watchers": 5,
-      "issues": 119,
-      "closedIssues": 85,
+      "issues": 118,
+      "closedIssues": 84,
       "pullRequests": 178,
       "mergedPullRequests": 146,
       "isFork": false,
@@ -2594,13 +2594,13 @@
     }
   ],
   "totals": {
-    "stars": 6895,
+    "stars": 6894,
     "repositories": 58,
-    "forks": 878,
+    "forks": 877,
     "watchers": 64,
-    "issues": 196,
+    "issues": 195,
     "pullRequests": 268,
-    "issueCloseRate": 77.55102040816327,
+    "issueCloseRate": 77.43589743589745,
     "prMergeRate": 75,
     "topLanguage": "TypeScript",
     "languages": {
@@ -2624,13 +2624,13 @@
     "progress": 0.9866666666666667,
     "breakdown": {
       "repositories": 58,
-      "stars": 3447.5,
+      "stars": 3447,
       "commits": 44.1,
       "issues": 0.3,
       "pullRequests": 5.4,
       "followers": 14.4,
       "contributedRepositories": 110,
-      "forks": 175.6,
+      "forks": 175.4,
       "starMilestone": 1000,
       "averageStars": 100,
       "longevity": 25
