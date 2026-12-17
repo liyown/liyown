@@ -70,6 +70,7 @@ Also creating **[dshx.io](https://dshx.io)** and open-source software across Typ
 ### Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [把控制台搬进 390px：Dock、返回键与双岛 Header 的一次重做](https://liyown.com/posts/web-typescript/console-mobile-chrome-redesign)
 - [你说不清楚的效果，AI 也做不出来](https://liyown.com/posts/web-typescript/ui-ux-130-terms)
 - [OAuth 二十年：从共享密码到 MCP 自动授权](https://liyown.com/posts/web-typescript/oauth-twenty-years-mcp-auto-authorization)
 - [我让 AI Agent 直接整理我的 Chrome 书签](https://liyown.com/posts/agent-llm-engineering/ai-agent-organize-chrome-bookmarks)
@@ -79,7 +80,6 @@ Also creating **[dshx.io](https://dshx.io)** and open-source software across Typ
 - [一个人同时指挥十几个 Coding Agent，到底该用什么工具？](https://liyown.com/posts/engineering-toolchain/multi-agent-coding-platforms-comparison)
 - [模块化单体里的 DDD：跨域调用与两种 Service 的分界](https://liyown.com/posts/software-architecture-design/ddd-modular-monolith-cross-domain-calls-and-two-kinds-of-service)
 - [第六篇：指令集架构与计算机生态](https://liyown.com/posts/codenotes/isa-and-computer-ecosystem)
-- [第五篇：指令集与 CPU 微架构](https://liyown.com/posts/codenotes/instruction-set-and-cpu-microarchitecture)
 <!-- BLOG-POST-LIST:END -->
 
 ### Recent Activity
