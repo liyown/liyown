@@ -85,16 +85,16 @@ Also creating **[dshx.io](https://dshx.io)** and open-source software across Typ
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#75](https://github.com/liyown/ai-trend-publish/pull/75#issuecomment-7687110557) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-2. 🎉 Merged PR [#4](https://github.com/becomeopc/homebrew-tap/pull/4) in [becomeopc/homebrew-tap](https://github.com/becomeopc/homebrew-tap)
-3. 💪 Opened PR [#4](https://github.com/becomeopc/homebrew-tap/pull/4) in [becomeopc/homebrew-tap](https://github.com/becomeopc/homebrew-tap)
-4. 🎉 Merged PR [#97](https://github.com/liyown/ai-trend-publish/pull/97) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-5. 💪 Opened PR [#97](https://github.com/liyown/ai-trend-publish/pull/97) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-6. 🎉 Merged PR [#96](https://github.com/liyown/ai-trend-publish/pull/96) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-7. 💪 Opened PR [#96](https://github.com/liyown/ai-trend-publish/pull/96) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-8. 🎉 Merged PR [#95](https://github.com/liyown/ai-trend-publish/pull/95) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-9. 💪 Opened PR [#95](https://github.com/liyown/ai-trend-publish/pull/95) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
-10. 🗣 Commented on [#87](https://github.com/liyown/ai-trend-publish/pull/87#issuecomment-7676532706) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+1. ❗ Opened issue [#59](https://github.com/Innei/Yohaku/issues/59) in [Innei/Yohaku](https://github.com/Innei/Yohaku)
+2. 🗣 Commented on [#75](https://github.com/liyown/ai-trend-publish/pull/75#issuecomment-7687110557) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+3. 🎉 Merged PR [#4](https://github.com/becomeopc/homebrew-tap/pull/4) in [becomeopc/homebrew-tap](https://github.com/becomeopc/homebrew-tap)
+4. 💪 Opened PR [#4](https://github.com/becomeopc/homebrew-tap/pull/4) in [becomeopc/homebrew-tap](https://github.com/becomeopc/homebrew-tap)
+5. 🎉 Merged PR [#97](https://github.com/liyown/ai-trend-publish/pull/97) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+6. 💪 Opened PR [#97](https://github.com/liyown/ai-trend-publish/pull/97) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+7. 🎉 Merged PR [#96](https://github.com/liyown/ai-trend-publish/pull/96) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+8. 💪 Opened PR [#96](https://github.com/liyown/ai-trend-publish/pull/96) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+9. 🎉 Merged PR [#95](https://github.com/liyown/ai-trend-publish/pull/95) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+10. 💪 Opened PR [#95](https://github.com/liyown/ai-trend-publish/pull/95) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
 <!--END_SECTION:activity-->
 
 ---
