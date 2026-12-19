@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceKey": "78d9b481aa83d5ec",
-  "collectedAt": "2026-12-18T04:59:17.381Z",
+  "collectedAt": "2026-12-19T04:53:12.267Z",
   "window": {
-    "from": "2025-12-18T04:59:17.381Z",
-    "to": "2026-12-18T04:59:17.381Z"
+    "from": "2025-12-19T04:53:12.267Z",
+    "to": "2026-12-19T04:53:12.267Z"
   },
   "scope": {
     "username": "liyown",
@@ -19,16 +19,12 @@
     "followers": 48,
     "following": 4,
     "contributedTo": 57,
-    "contributions": 704,
+    "contributions": 722,
     "commits": 441,
     "issues": 7,
     "pullRequests": 54,
     "reviews": 1,
     "calendar": [
-      {
-        "date": "2025-12-18",
-        "count": 0
-      },
       {
         "date": "2025-12-19",
         "count": 3
@@ -1487,7 +1483,11 @@
       },
       {
         "date": "2026-12-18",
-        "count": 6
+        "count": 20
+      },
+      {
+        "date": "2026-12-19",
+        "count": 4
       }
     ]
   },
@@ -1985,7 +1985,7 @@
       "description": "A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM.",
       "url": "https://github.com/liyown/marknative",
       "language": "TypeScript",
-      "stars": 656,
+      "stars": 655,
       "forks": 33,
       "watchers": 4,
       "issues": 4,
@@ -2581,7 +2581,7 @@
       "description": "A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM.",
       "url": "https://github.com/liyown/marknative",
       "language": "TypeScript",
-      "stars": 656,
+      "stars": 655,
       "forks": 33,
       "watchers": 4,
       "issues": 4,
@@ -2594,7 +2594,7 @@
     }
   ],
   "totals": {
-    "stars": 6896,
+    "stars": 6895,
     "repositories": 58,
     "forks": 878,
     "watchers": 64,
@@ -2618,13 +2618,13 @@
   "rating": {
     "version": "v2",
     "grade": "SS+",
-    "score": 4985,
+    "score": 4984,
     "nextGrade": "SSS",
     "nextScore": 5000,
-    "progress": 0.99,
+    "progress": 0.9893333333333333,
     "breakdown": {
       "repositories": 58,
-      "stars": 3448,
+      "stars": 3447.5,
       "commits": 44.1,
       "issues": 0.35,
       "pullRequests": 5.4,
