@@ -35,7 +35,7 @@ Also creating **[dshx.io](https://dshx.io)** and open-source software across Typ
 | Repository | Description | Language | Stars |
 | :--- | :--- | :--- | ---: |
 | [ai-trend-publish](https://github.com/liyown/ai-trend-publish) | Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing. | TypeScript | 3,290 |
-| [marknative](https://github.com/liyown/marknative) | A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM. | TypeScript | 656 |
+| [marknative](https://github.com/liyown/marknative) | A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM. | TypeScript | 655 |
 | [ai-search4ai-go](https://github.com/liyown/ai-search4ai-go) | A Go search proxy enabling LLMs to fetch real-time web information via API. | Go | 73 |
 | [XHSSpec](https://github.com/liyown/XHSSpec) | Spec-driven AI workflow for Xiaohongshu: ideation, copywriting, cover generation, and analytics. | TypeScript | 47 |
 | [nextjs_stream_demo](https://github.com/liyown/nextjs_stream_demo) | Interactive breakdown of Next.js streaming SSR and Suspense internals ($RC and self.__next_f). | JavaScript | 25 |
