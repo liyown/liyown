@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceKey": "78d9b481aa83d5ec",
-  "collectedAt": "2026-12-20T04:41:56.857Z",
+  "collectedAt": "2026-12-21T05:11:46.238Z",
   "window": {
-    "from": "2025-12-20T04:41:56.857Z",
-    "to": "2026-12-20T04:41:56.857Z"
+    "from": "2025-12-21T05:11:46.238Z",
+    "to": "2026-12-21T05:11:46.238Z"
   },
   "scope": {
     "username": "liyown",
@@ -19,8 +19,8 @@
     "followers": 48,
     "following": 4,
     "contributedTo": 57,
-    "contributions": 732,
-    "commits": 438,
+    "contributions": 738,
+    "commits": 437,
     "issues": 7,
     "pullRequests": 54,
     "reviews": 1,
@@ -1483,7 +1483,11 @@
       },
       {
         "date": "2026-12-20",
-        "count": 6
+        "count": 10
+      },
+      {
+        "date": "2026-12-21",
+        "count": 3
       }
     ]
   },
@@ -1531,7 +1535,7 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2702,
+      "stars": 2701,
       "forks": 337,
       "watchers": 5,
       "issues": 118,
@@ -1693,7 +1697,7 @@
       "description": "Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing.",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3291,
+      "stars": 3292,
       "forks": 461,
       "watchers": 22,
       "issues": 54,
@@ -1788,7 +1792,7 @@
       "watchers": 0,
       "issues": 4,
       "closedIssues": 0,
-      "pullRequests": 12,
+      "pullRequests": 13,
       "mergedPullRequests": 4,
       "isFork": false,
       "isArchived": false,
@@ -2541,7 +2545,7 @@
       "description": "Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing.",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3291,
+      "stars": 3292,
       "forks": 461,
       "watchers": 22,
       "issues": 54,
@@ -2559,7 +2563,7 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2702,
+      "stars": 2701,
       "forks": 337,
       "watchers": 5,
       "issues": 118,
@@ -2595,9 +2599,9 @@
     "forks": 879,
     "watchers": 64,
     "issues": 195,
-    "pullRequests": 270,
+    "pullRequests": 271,
     "issueCloseRate": 77.43589743589745,
-    "prMergeRate": 74.44444444444444,
+    "prMergeRate": 74.16974169741697,
     "topLanguage": "TypeScript",
     "languages": {
       "TypeScript": 14,
@@ -2621,7 +2625,7 @@
     "breakdown": {
       "repositories": 58,
       "stars": 3448,
-      "commits": 43.8,
+      "commits": 43.7,
       "issues": 0.35,
       "pullRequests": 5.4,
       "followers": 14.4,
