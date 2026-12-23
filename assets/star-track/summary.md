@@ -1,16 +1,16 @@
 # Evan · Star Track
 
-Updated: 2026-12-22T06:28:17.316Z (UTC)
+Updated: 2026-12-23T05:46:07.449Z (UTC)
 
 Public repository owners: liyown, afilmory
 
-Personal contribution window: 2025-12-22T06:28:17.316Z to 2026-12-22T06:28:17.316Z
+Personal contribution window: 2025-12-23T05:46:07.449Z to 2026-12-23T05:46:07.449Z
 
 | Metric | Value | Scope |
 | --- | ---: | --- |
-| Stars | 6898 | Selected public repositories |
+| Stars | 6899 | Selected public repositories |
 | Repositories | 58 | Selected public repositories |
-| Forks received | 880 | Selected public repositories |
+| Forks received | 877 | Selected public repositories |
 | Watchers | 64 | Subscribers, not stars |
 | Issues | 195 | All authors in selected repositories |
 | Pull requests | 271 | All authors in selected repositories |
@@ -27,7 +27,7 @@ Personal contribution window: 2025-12-22T06:28:17.316Z to 2026-12-22T06:28:17.31
 ## Selected work
 
 - [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish) — Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing. (3293 stars)
-- [Afilmory/afilmory](https://github.com/Afilmory/afilmory) — Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer. (2702 stars)
+- [Afilmory/afilmory](https://github.com/Afilmory/afilmory) — Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer. (2703 stars)
 - [liyown/marknative](https://github.com/liyown/marknative) — A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM. (655 stars)
 
 ## Open-source impact rating
@@ -39,13 +39,13 @@ This is a transparent project-impact score, not an individual skill ranking. Org
 | Component | Points |
 | --- | ---: |
 | repositories | 58 |
-| stars | 3449 |
+| stars | 3449.5 |
 | commits | 43.7 |
 | issues | 0.35 |
 | pullRequests | 5.4 |
 | followers | 14.4 |
 | contributedRepositories | 114 |
-| forks | 176 |
+| forks | 175.4 |
 | starMilestone | 1000 |
 | averageStars | 100 |
 | longevity | 25 |
