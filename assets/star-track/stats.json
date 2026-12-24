@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceKey": "78d9b481aa83d5ec",
-  "collectedAt": "2026-12-23T05:46:07.449Z",
+  "collectedAt": "2026-12-24T05:49:23.815Z",
   "window": {
-    "from": "2025-12-23T05:46:07.449Z",
-    "to": "2026-12-23T05:46:07.449Z"
+    "from": "2025-12-24T05:49:23.815Z",
+    "to": "2026-12-24T05:49:23.815Z"
   },
   "scope": {
     "username": "liyown",
@@ -19,16 +19,12 @@
     "followers": 48,
     "following": 4,
     "contributedTo": 57,
-    "contributions": 740,
+    "contributions": 749,
     "commits": 437,
     "issues": 7,
     "pullRequests": 54,
     "reviews": 1,
     "calendar": [
-      {
-        "date": "2025-12-23",
-        "count": 0
-      },
       {
         "date": "2025-12-24",
         "count": 1
@@ -1487,7 +1483,11 @@
       },
       {
         "date": "2026-12-23",
-        "count": 0
+        "count": 5
+      },
+      {
+        "date": "2026-12-24",
+        "count": 4
       }
     ]
   },
@@ -1697,7 +1697,7 @@
       "description": "Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing.",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3293,
+      "stars": 3294,
       "forks": 461,
       "watchers": 22,
       "issues": 54,
@@ -2545,7 +2545,7 @@
       "description": "Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing.",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3293,
+      "stars": 3294,
       "forks": 461,
       "watchers": 22,
       "issues": 54,
@@ -2594,7 +2594,7 @@
     }
   ],
   "totals": {
-    "stars": 6899,
+    "stars": 6900,
     "repositories": 58,
     "forks": 877,
     "watchers": 64,
@@ -2624,7 +2624,7 @@
     "progress": 0.9906666666666667,
     "breakdown": {
       "repositories": 58,
-      "stars": 3449.5,
+      "stars": 3450,
       "commits": 43.7,
       "issues": 0.35,
       "pullRequests": 5.4,
