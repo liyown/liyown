@@ -1,25 +1,25 @@
 # Evan · Star Track
 
-Updated: 2026-12-25T05:40:05.718Z (UTC)
+Updated: 2026-12-26T05:35:38.100Z (UTC)
 
 Public repository owners: liyown, afilmory
 
-Personal contribution window: 2025-12-25T05:40:05.718Z to 2026-12-25T05:40:05.718Z
+Personal contribution window: 2025-12-26T05:35:38.100Z to 2026-12-26T05:35:38.100Z
 
 | Metric | Value | Scope |
 | --- | ---: | --- |
-| Stars | 6901 | Selected public repositories |
+| Stars | 6902 | Selected public repositories |
 | Repositories | 58 | Selected public repositories |
-| Forks received | 878 | Selected public repositories |
+| Forks received | 879 | Selected public repositories |
 | Watchers | 64 | Subscribers, not stars |
-| Issues | 195 | All authors in selected repositories |
-| Pull requests | 272 | All authors in selected repositories |
-| Issue close rate | 77.4% | Selected repositories |
-| PR merge rate | 74.3% | Selected repositories |
-| Contributions | 751 | Personal, past 365 days |
-| Commits | 436 | GitHub contribution rules, past 365 days |
+| Issues | 196 | All authors in selected repositories |
+| Pull requests | 279 | All authors in selected repositories |
+| Issue close rate | 77.0% | Selected repositories |
+| PR merge rate | 75.3% | Selected repositories |
+| Contributions | 759 | Personal, past 365 days |
+| Commits | 438 | GitHub contribution rules, past 365 days |
 | Issues opened | 7 | Personal, past 365 days |
-| PRs opened | 54 | Personal, past 365 days |
+| PRs opened | 56 | Personal, past 365 days |
 | PR reviews | 1 | Personal, past 365 days |
 | Followers | 48 | Personal |
 | Top language | TypeScript | Count of repositories by primary language |
@@ -32,20 +32,20 @@ Personal contribution window: 2025-12-25T05:40:05.718Z to 2026-12-25T05:40:05.71
 
 ## Open-source impact rating
 
-SS+ · 4987 points · formula v2
+SS+ · 4988 points · formula v2
 
 This is a transparent project-impact score, not an individual skill ranking. Organization stars and forks belong to the whole organization. Contribution counts follow the API visibility of the supplied token and may include private contribution aggregates; private repository names are never requested.
 
 | Component | Points |
 | --- | ---: |
 | repositories | 58 |
-| stars | 3450.5 |
-| commits | 43.6 |
+| stars | 3451 |
+| commits | 43.8 |
 | issues | 0.35 |
-| pullRequests | 5.4 |
+| pullRequests | 5.6 |
 | followers | 14.4 |
 | contributedRepositories | 114 |
-| forks | 175.6 |
+| forks | 175.8 |
 | starMilestone | 1000 |
 | averageStars | 100 |
 | longevity | 25 |
