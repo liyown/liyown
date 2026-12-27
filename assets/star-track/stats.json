@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceKey": "78d9b481aa83d5ec",
-  "collectedAt": "2026-12-26T05:35:38.100Z",
+  "collectedAt": "2026-12-27T05:26:45.874Z",
   "window": {
-    "from": "2025-12-26T05:35:38.100Z",
-    "to": "2026-12-26T05:35:38.100Z"
+    "from": "2025-12-27T05:26:45.874Z",
+    "to": "2026-12-27T05:26:45.874Z"
   },
   "scope": {
     "username": "liyown",
@@ -19,20 +19,12 @@
     "followers": 48,
     "following": 4,
     "contributedTo": 57,
-    "contributions": 759,
+    "contributions": 769,
     "commits": 438,
     "issues": 7,
     "pullRequests": 56,
     "reviews": 1,
     "calendar": [
-      {
-        "date": "2025-12-26",
-        "count": 0
-      },
-      {
-        "date": "2025-12-27",
-        "count": 0
-      },
       {
         "date": "2025-12-28",
         "count": 0
@@ -1487,6 +1479,10 @@
       },
       {
         "date": "2026-12-26",
+        "count": 10
+      },
+      {
+        "date": "2026-12-27",
         "count": 1
       }
     ]
@@ -1790,7 +1786,7 @@
       "stars": 9,
       "forks": 0,
       "watchers": 0,
-      "issues": 4,
+      "issues": 5,
       "closedIssues": 0,
       "pullRequests": 13,
       "mergedPullRequests": 4,
@@ -2598,9 +2594,9 @@
     "repositories": 58,
     "forks": 879,
     "watchers": 64,
-    "issues": 196,
+    "issues": 197,
     "pullRequests": 279,
-    "issueCloseRate": 77.04081632653062,
+    "issueCloseRate": 76.6497461928934,
     "prMergeRate": 75.26881720430107,
     "topLanguage": "TypeScript",
     "languages": {
