@@ -1,16 +1,16 @@
 # Evan · Star Track
 
-Updated: 2026-12-27T05:26:45.874Z (UTC)
+Updated: 2026-12-28T05:55:16.152Z (UTC)
 
 Public repository owners: liyown, afilmory
 
-Personal contribution window: 2025-12-27T05:26:45.874Z to 2026-12-27T05:26:45.874Z
+Personal contribution window: 2025-12-28T05:55:16.152Z to 2026-12-28T05:55:16.152Z
 
 | Metric | Value | Scope |
 | --- | ---: | --- |
-| Stars | 6902 | Selected public repositories |
+| Stars | 6904 | Selected public repositories |
 | Repositories | 58 | Selected public repositories |
-| Forks received | 879 | Selected public repositories |
+| Forks received | 878 | Selected public repositories |
 | Watchers | 64 | Subscribers, not stars |
 | Issues | 197 | All authors in selected repositories |
 | Pull requests | 279 | All authors in selected repositories |
@@ -26,26 +26,26 @@ Personal contribution window: 2025-12-27T05:26:45.874Z to 2026-12-27T05:26:45.87
 
 ## Selected work
 
-- [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish) — Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing. (3295 stars)
+- [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish) — Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing. (3296 stars)
 - [Afilmory/afilmory](https://github.com/Afilmory/afilmory) — Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer. (2703 stars)
-- [liyown/marknative](https://github.com/liyown/marknative) — A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM. (655 stars)
+- [liyown/marknative](https://github.com/liyown/marknative) — A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM. (656 stars)
 
 ## Open-source impact rating
 
-SS+ · 4988 points · formula v2
+SS+ · 4989 points · formula v2
 
 This is a transparent project-impact score, not an individual skill ranking. Organization stars and forks belong to the whole organization. Contribution counts follow the API visibility of the supplied token and may include private contribution aggregates; private repository names are never requested.
 
 | Component | Points |
 | --- | ---: |
 | repositories | 58 |
-| stars | 3451 |
+| stars | 3452 |
 | commits | 43.8 |
 | issues | 0.35 |
 | pullRequests | 5.6 |
 | followers | 14.4 |
 | contributedRepositories | 114 |
-| forks | 175.8 |
+| forks | 175.6 |
 | starMilestone | 1000 |
 | averageStars | 100 |
 | longevity | 25 |
