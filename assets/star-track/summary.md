@@ -1,24 +1,24 @@
 # Evan · Star Track
 
-Updated: 2026-12-28T05:55:16.152Z (UTC)
+Updated: 2026-12-29T06:53:49.826Z (UTC)
 
 Public repository owners: liyown, afilmory
 
-Personal contribution window: 2025-12-28T05:55:16.152Z to 2026-12-28T05:55:16.152Z
+Personal contribution window: 2025-12-29T06:53:49.826Z to 2026-12-29T06:53:49.826Z
 
 | Metric | Value | Scope |
 | --- | ---: | --- |
-| Stars | 6904 | Selected public repositories |
+| Stars | 6906 | Selected public repositories |
 | Repositories | 58 | Selected public repositories |
 | Forks received | 878 | Selected public repositories |
 | Watchers | 64 | Subscribers, not stars |
-| Issues | 197 | All authors in selected repositories |
+| Issues | 198 | All authors in selected repositories |
 | Pull requests | 279 | All authors in selected repositories |
-| Issue close rate | 76.6% | Selected repositories |
+| Issue close rate | 76.3% | Selected repositories |
 | PR merge rate | 75.3% | Selected repositories |
-| Contributions | 769 | Personal, past 365 days |
+| Contributions | 773 | Personal, past 365 days |
 | Commits | 438 | GitHub contribution rules, past 365 days |
-| Issues opened | 7 | Personal, past 365 days |
+| Issues opened | 8 | Personal, past 365 days |
 | PRs opened | 56 | Personal, past 365 days |
 | PR reviews | 1 | Personal, past 365 days |
 | Followers | 48 | Personal |
@@ -26,25 +26,25 @@ Personal contribution window: 2025-12-28T05:55:16.152Z to 2026-12-28T05:55:16.15
 
 ## Selected work
 
-- [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish) — Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing. (3296 stars)
-- [Afilmory/afilmory](https://github.com/Afilmory/afilmory) — Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer. (2703 stars)
+- [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish) — Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing. (3297 stars)
+- [Afilmory/afilmory](https://github.com/Afilmory/afilmory) — Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer. (2704 stars)
 - [liyown/marknative](https://github.com/liyown/marknative) — A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM. (656 stars)
 
 ## Open-source impact rating
 
-SS+ · 4989 points · formula v2
+SS+ · 4992 points · formula v2
 
 This is a transparent project-impact score, not an individual skill ranking. Organization stars and forks belong to the whole organization. Contribution counts follow the API visibility of the supplied token and may include private contribution aggregates; private repository names are never requested.
 
 | Component | Points |
 | --- | ---: |
 | repositories | 58 |
-| stars | 3452 |
+| stars | 3453 |
 | commits | 43.8 |
-| issues | 0.35 |
+| issues | 0.4 |
 | pullRequests | 5.6 |
 | followers | 14.4 |
-| contributedRepositories | 114 |
+| contributedRepositories | 116 |
 | forks | 175.6 |
 | starMilestone | 1000 |
 | averageStars | 100 |

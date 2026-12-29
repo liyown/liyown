@@ -12,7 +12,7 @@ Also creating **[dshx.io](https://dshx.io)** and open-source software across Typ
   <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/star-track/profile-dark-compact.svg" />
   <source media="(max-width: 640px)" srcset="assets/star-track/profile-light-compact.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/star-track/profile-dark.svg" />
-  <img src="assets/star-track/profile-light.svg" alt="Evan: 6904 stars, 58 repositories, 769 contributions, SS+ (4989). Updated 2026-12-28 UTC." width="100%" />
+  <img src="assets/star-track/profile-light.svg" alt="Evan: 6906 stars, 58 repositories, 773 contributions, SS+ (4992). Updated 2026-12-29 UTC." width="100%" />
 </picture>
 
 <!-- prettier-ignore-end -->

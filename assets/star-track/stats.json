@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceKey": "78d9b481aa83d5ec",
-  "collectedAt": "2026-12-28T05:55:16.152Z",
+  "collectedAt": "2026-12-29T06:53:49.826Z",
   "window": {
-    "from": "2025-12-28T05:55:16.152Z",
-    "to": "2026-12-28T05:55:16.152Z"
+    "from": "2025-12-29T06:53:49.826Z",
+    "to": "2026-12-29T06:53:49.826Z"
   },
   "scope": {
     "username": "liyown",
@@ -18,17 +18,13 @@
     "createdAt": "2019-09-19T05:18:46Z",
     "followers": 48,
     "following": 4,
-    "contributedTo": 57,
-    "contributions": 769,
+    "contributedTo": 58,
+    "contributions": 773,
     "commits": 438,
-    "issues": 7,
+    "issues": 8,
     "pullRequests": 56,
     "reviews": 1,
     "calendar": [
-      {
-        "date": "2025-12-28",
-        "count": 0
-      },
       {
         "date": "2025-12-29",
         "count": 0
@@ -1487,7 +1483,11 @@
       },
       {
         "date": "2026-12-28",
-        "count": 0
+        "count": 1
+      },
+      {
+        "date": "2026-12-29",
+        "count": 3
       }
     ]
   },
@@ -1535,10 +1535,10 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2703,
+      "stars": 2704,
       "forks": 336,
       "watchers": 5,
-      "issues": 119,
+      "issues": 120,
       "closedIssues": 84,
       "pullRequests": 184,
       "mergedPullRequests": 152,
@@ -1697,7 +1697,7 @@
       "description": "Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing.",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3296,
+      "stars": 3297,
       "forks": 461,
       "watchers": 22,
       "issues": 54,
@@ -2545,7 +2545,7 @@
       "description": "Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing.",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3296,
+      "stars": 3297,
       "forks": 461,
       "watchers": 22,
       "issues": 54,
@@ -2563,10 +2563,10 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2703,
+      "stars": 2704,
       "forks": 336,
       "watchers": 5,
-      "issues": 119,
+      "issues": 120,
       "closedIssues": 84,
       "pullRequests": 184,
       "mergedPullRequests": 152,
@@ -2594,13 +2594,13 @@
     }
   ],
   "totals": {
-    "stars": 6904,
+    "stars": 6906,
     "repositories": 58,
     "forks": 878,
     "watchers": 64,
-    "issues": 197,
+    "issues": 198,
     "pullRequests": 279,
-    "issueCloseRate": 76.6497461928934,
+    "issueCloseRate": 76.26262626262627,
     "prMergeRate": 75.26881720430107,
     "topLanguage": "TypeScript",
     "languages": {
@@ -2618,18 +2618,18 @@
   "rating": {
     "version": "v2",
     "grade": "SS+",
-    "score": 4989,
+    "score": 4992,
     "nextGrade": "SSS",
     "nextScore": 5000,
-    "progress": 0.9926666666666667,
+    "progress": 0.9946666666666667,
     "breakdown": {
       "repositories": 58,
-      "stars": 3452,
+      "stars": 3453,
       "commits": 43.8,
-      "issues": 0.35,
+      "issues": 0.4,
       "pullRequests": 5.6,
       "followers": 14.4,
-      "contributedRepositories": 114,
+      "contributedRepositories": 116,
       "forks": 175.6,
       "starMilestone": 1000,
       "averageStars": 100,
