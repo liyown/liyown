@@ -85,16 +85,16 @@ Also creating **[dshx.io](https://dshx.io)** and open-source software across Typ
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#16](https://github.com/becomeopc/ai-navigation/issues/16) in [becomeopc/ai-navigation](https://github.com/becomeopc/ai-navigation)
-2. 🗣 Commented on [#16](https://github.com/becomeopc/ai-navigation/issues/16#issuecomment-8208468213) in [becomeopc/ai-navigation](https://github.com/becomeopc/ai-navigation)
-3. 🔒 Closed issue [#15](https://github.com/becomeopc/ai-navigation/issues/15) in [becomeopc/ai-navigation](https://github.com/becomeopc/ai-navigation)
-4. 🗣 Commented on [#15](https://github.com/becomeopc/ai-navigation/issues/15#issuecomment-8208467433) in [becomeopc/ai-navigation](https://github.com/becomeopc/ai-navigation)
-5. 🗣 Commented on [#14](https://github.com/becomeopc/ai-navigation/issues/14#issuecomment-8208466660) in [becomeopc/ai-navigation](https://github.com/becomeopc/ai-navigation)
-6. 🔒 Closed issue [#14](https://github.com/becomeopc/ai-navigation/issues/14) in [becomeopc/ai-navigation](https://github.com/becomeopc/ai-navigation)
-7. 🔒 Closed issue [#12](https://github.com/becomeopc/ai-navigation/issues/12) in [becomeopc/ai-navigation](https://github.com/becomeopc/ai-navigation)
-8. 🗣 Commented on [#12](https://github.com/becomeopc/ai-navigation/issues/12#issuecomment-8208465757) in [becomeopc/ai-navigation](https://github.com/becomeopc/ai-navigation)
-9. 🎉 Merged PR [#17](https://github.com/becomeopc/ai-navigation/pull/17) in [becomeopc/ai-navigation](https://github.com/becomeopc/ai-navigation)
-10. 💪 Opened PR [#17](https://github.com/becomeopc/ai-navigation/pull/17) in [becomeopc/ai-navigation](https://github.com/becomeopc/ai-navigation)
+1. 💪 Opened PR [#114](https://github.com/liyown/ai-trend-publish/pull/114) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+2. 💪 Opened PR [#113](https://github.com/liyown/ai-trend-publish/pull/113) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+3. 🎉 Merged PR [#110](https://github.com/liyown/ai-trend-publish/pull/110) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+4. 💪 Opened PR [#110](https://github.com/liyown/ai-trend-publish/pull/110) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+5. 🎉 Merged PR [#109](https://github.com/liyown/ai-trend-publish/pull/109) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+6. 💪 Opened PR [#109](https://github.com/liyown/ai-trend-publish/pull/109) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+7. 🎉 Merged PR [#107](https://github.com/liyown/ai-trend-publish/pull/107) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+8. 💪 Opened PR [#107](https://github.com/liyown/ai-trend-publish/pull/107) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+9. 🎉 Merged PR [#105](https://github.com/liyown/ai-trend-publish/pull/105) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
+10. 💪 Opened PR [#105](https://github.com/liyown/ai-trend-publish/pull/105) in [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish)
 <!--END_SECTION:activity-->
 
 ---
