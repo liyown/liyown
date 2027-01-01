@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceKey": "78d9b481aa83d5ec",
-  "collectedAt": "2026-12-31T05:58:14.979Z",
+  "collectedAt": "2027-01-01T06:27:24.744Z",
   "window": {
-    "from": "2025-12-31T05:58:14.979Z",
-    "to": "2026-12-31T05:58:14.979Z"
+    "from": "2026-01-01T06:27:24.744Z",
+    "to": "2027-01-01T06:27:24.744Z"
   },
   "scope": {
     "username": "liyown",
@@ -25,10 +25,6 @@
     "pullRequests": 64,
     "reviews": 1,
     "calendar": [
-      {
-        "date": "2025-12-31",
-        "count": 0
-      },
       {
         "date": "2026-01-01",
         "count": 0
@@ -1488,6 +1484,10 @@
       {
         "date": "2026-12-31",
         "count": 0
+      },
+      {
+        "date": "2027-01-01",
+        "count": 0
       }
     ]
   },
@@ -1536,7 +1536,7 @@
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
       "stars": 2707,
-      "forks": 337,
+      "forks": 339,
       "watchers": 5,
       "issues": 120,
       "closedIssues": 118,
@@ -1698,7 +1698,7 @@
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
       "stars": 3300,
-      "forks": 463,
+      "forks": 464,
       "watchers": 22,
       "issues": 54,
       "closedIssues": 53,
@@ -1792,7 +1792,7 @@
       "watchers": 0,
       "issues": 5,
       "closedIssues": 0,
-      "pullRequests": 13,
+      "pullRequests": 14,
       "mergedPullRequests": 4,
       "isFork": false,
       "isArchived": false,
@@ -2546,7 +2546,7 @@
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
       "stars": 3300,
-      "forks": 463,
+      "forks": 464,
       "watchers": 22,
       "issues": 54,
       "closedIssues": 53,
@@ -2564,7 +2564,7 @@
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
       "stars": 2707,
-      "forks": 337,
+      "forks": 339,
       "watchers": 5,
       "issues": 120,
       "closedIssues": 118,
@@ -2596,12 +2596,12 @@
   "totals": {
     "stars": 6912,
     "repositories": 58,
-    "forks": 881,
+    "forks": 884,
     "watchers": 64,
     "issues": 198,
-    "pullRequests": 293,
+    "pullRequests": 294,
     "issueCloseRate": 93.43434343434343,
-    "prMergeRate": 75.42662116040955,
+    "prMergeRate": 75.17006802721087,
     "topLanguage": "TypeScript",
     "languages": {
       "TypeScript": 14,
@@ -2630,7 +2630,7 @@
       "pullRequests": 6.4,
       "followers": 14.4,
       "contributedRepositories": 116,
-      "forks": 176.2,
+      "forks": 176.8,
       "starMilestone": 1000,
       "averageStars": 100,
       "longevity": 25

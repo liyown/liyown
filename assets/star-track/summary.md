@@ -1,21 +1,21 @@
 # Evan · Star Track
 
-Updated: 2026-12-31T05:58:14.979Z (UTC)
+Updated: 2027-01-01T06:27:24.744Z (UTC)
 
 Public repository owners: liyown, afilmory
 
-Personal contribution window: 2025-12-31T05:58:14.979Z to 2026-12-31T05:58:14.979Z
+Personal contribution window: 2026-01-01T06:27:24.744Z to 2027-01-01T06:27:24.744Z
 
 | Metric | Value | Scope |
 | --- | ---: | --- |
 | Stars | 6912 | Selected public repositories |
 | Repositories | 58 | Selected public repositories |
-| Forks received | 881 | Selected public repositories |
+| Forks received | 884 | Selected public repositories |
 | Watchers | 64 | Subscribers, not stars |
 | Issues | 198 | All authors in selected repositories |
-| Pull requests | 293 | All authors in selected repositories |
+| Pull requests | 294 | All authors in selected repositories |
 | Issue close rate | 93.4% | Selected repositories |
-| PR merge rate | 75.4% | Selected repositories |
+| PR merge rate | 75.2% | Selected repositories |
 | Contributions | 801 | Personal, past 365 days |
 | Commits | 444 | GitHub contribution rules, past 365 days |
 | Issues opened | 8 | Personal, past 365 days |
@@ -45,7 +45,7 @@ This is a transparent project-impact score, not an individual skill ranking. Org
 | pullRequests | 6.4 |
 | followers | 14.4 |
 | contributedRepositories | 116 |
-| forks | 176.2 |
+| forks | 176.8 |
 | starMilestone | 1000 |
 | averageStars | 100 |
 | longevity | 25 |
