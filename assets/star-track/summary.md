@@ -1,22 +1,22 @@
 # Evan · Star Track
 
-Updated: 2027-01-01T06:27:24.744Z (UTC)
+Updated: 2027-01-02T05:49:48.594Z (UTC)
 
 Public repository owners: liyown, afilmory
 
-Personal contribution window: 2026-01-01T06:27:24.744Z to 2027-01-01T06:27:24.744Z
+Personal contribution window: 2026-01-02T05:49:48.594Z to 2027-01-02T05:49:48.594Z
 
 | Metric | Value | Scope |
 | --- | ---: | --- |
-| Stars | 6912 | Selected public repositories |
+| Stars | 6911 | Selected public repositories |
 | Repositories | 58 | Selected public repositories |
 | Forks received | 884 | Selected public repositories |
 | Watchers | 64 | Subscribers, not stars |
 | Issues | 198 | All authors in selected repositories |
-| Pull requests | 294 | All authors in selected repositories |
+| Pull requests | 295 | All authors in selected repositories |
 | Issue close rate | 93.4% | Selected repositories |
-| PR merge rate | 75.2% | Selected repositories |
-| Contributions | 801 | Personal, past 365 days |
+| PR merge rate | 75.3% | Selected repositories |
+| Contributions | 810 | Personal, past 365 days |
 | Commits | 444 | GitHub contribution rules, past 365 days |
 | Issues opened | 8 | Personal, past 365 days |
 | PRs opened | 64 | Personal, past 365 days |
@@ -27,7 +27,7 @@ Personal contribution window: 2026-01-01T06:27:24.744Z to 2027-01-01T06:27:24.74
 ## Selected work
 
 - [liyown/ai-trend-publish](https://github.com/liyown/ai-trend-publish) — Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing. (3300 stars)
-- [Afilmory/afilmory](https://github.com/Afilmory/afilmory) — Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer. (2707 stars)
+- [Afilmory/afilmory](https://github.com/Afilmory/afilmory) — Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer. (2706 stars)
 - [liyown/marknative](https://github.com/liyown/marknative) — A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM. (656 stars)
 
 ## Open-source impact rating
@@ -39,7 +39,7 @@ This is a transparent project-impact score, not an individual skill ranking. Org
 | Component | Points |
 | --- | ---: |
 | repositories | 58 |
-| stars | 3456 |
+| stars | 3455.5 |
 | commits | 44.4 |
 | issues | 0.4 |
 | pullRequests | 6.4 |
